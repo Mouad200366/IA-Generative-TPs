@@ -1,0 +1,13 @@
+{
+  "date_utc": "2026-11-28T20:09:31.455181+00:00",
+  "commande": "python -m pytest -q",
+  "execution_reelle": true,
+  "tests_reussis": 36,
+  "secondes": 17.48,
+  "sortie": "....................................                                     [100%]\n36 passed in 17.48s",
+  "nature": "Tests sans appel LLM ; fixtures explicitement distinctes des intégrations réelles.",
+  "sha256_tests": {
+    "tests/test_contrats.py": "71bbbb4feb2748c3205707fa76f2f80a8c3a0df65fb96b7de01e05f1c9ee88ca",
+    "tests/test_fidelite.py": "6e6a9a1db1e492a98688f17694e9915f06360d6adbd1c2562628e0cc14775a80"
+  }
+}

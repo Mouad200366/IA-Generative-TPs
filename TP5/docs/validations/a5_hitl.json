@@ -1,0 +1,220 @@
+{
+  "signature": "41da53ce6c76b7066f97ab2e47fa017c7b09250bcc7148f3f6936ecf5746c4ac",
+  "nom": "a5_hitl",
+  "resultat": {
+    "scenarios": [
+      {
+        "decision_test_simulee": "approve",
+        "interruption": {
+          "action_requests": [
+            {
+              "name": "preparer_email_fictif",
+              "args": {
+                "destinataire": "client@example.invalid",
+                "objet": "Démonstration TP5"
+              },
+              "description": "Tool execution requires approval\n\nTool: preparer_email_fictif\nArgs: {'destinataire': 'client@example.invalid', 'objet': 'Démonstration TP5'}"
+            }
+          ],
+          "review_configs": [
+            {
+              "action_name": "preparer_email_fictif",
+              "allowed_decisions": [
+                "approve",
+                "edit",
+                "reject"
+              ]
+            }
+          ]
+        },
+        "reprise": [
+          {
+            "type": "human",
+            "contenu": "Prépare un email fictif à client@example.invalid, objet Démonstration TP5. Aucun envoi réel.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "ai",
+            "contenu": "",
+            "outil": null,
+            "appels": [
+              {
+                "name": "preparer_email_fictif",
+                "args": {
+                  "destinataire": "client@example.invalid",
+                  "objet": "Démonstration TP5"
+                },
+                "id": "559dab1f-3e5e-4906-a487-a3a14bc72797",
+                "type": "tool_call"
+              }
+            ],
+            "tool_call_id": null
+          },
+          {
+            "type": "tool",
+            "contenu": "{\"statut\": \"en_attente_fictive\", \"aucun_envoi\": true}",
+            "outil": "preparer_email_fictif",
+            "appels": [],
+            "tool_call_id": "559dab1f-3e5e-4906-a487-a3a14bc72797"
+          },
+          {
+            "type": "ai",
+            "contenu": "L'email fictif a été préparé avec succès et est en attente dans le système. Aucun envoi réel n’a lieu, comme demandé.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          }
+        ],
+        "effets_locaux_nouveaux": 1
+      },
+      {
+        "decision_test_simulee": "edit",
+        "interruption": {
+          "action_requests": [
+            {
+              "name": "preparer_email_fictif",
+              "args": {
+                "destinataire": "client@example.invalid",
+                "objet": "Démonstration TP5"
+              },
+              "description": "Tool execution requires approval\n\nTool: preparer_email_fictif\nArgs: {'destinataire': 'client@example.invalid', 'objet': 'Démonstration TP5'}"
+            }
+          ],
+          "review_configs": [
+            {
+              "action_name": "preparer_email_fictif",
+              "allowed_decisions": [
+                "approve",
+                "edit",
+                "reject"
+              ]
+            }
+          ]
+        },
+        "reprise": [
+          {
+            "type": "human",
+            "contenu": "Prépare un email fictif à client@example.invalid, objet Démonstration TP5. Aucun envoi réel.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "ai",
+            "contenu": "",
+            "outil": null,
+            "appels": [
+              {
+                "name": "preparer_email_fictif",
+                "args": {
+                  "destinataire": "client@example.invalid",
+                  "objet": "Démonstration TP5"
+                },
+                "id": "fdaee366-1812-4fd0-90dd-51c4af7f88c2",
+                "type": "tool_call"
+              }
+            ],
+            "tool_call_id": null
+          },
+          {
+            "type": "tool",
+            "contenu": "Note: a human reviewer replaced this tool call before it ran. The call recorded in your message is the one you produced, not the one that executed. This was intentional and authorized. Do not re-issue your original call. Executed instead: preparer_email_fictif with arguments {\"destinataire\": \"revision@example.invalid\", \"objet\": \"Objet corrig\\u00e9 par le sc\\u00e9nario de test\"}.\n\nTool response:\n{\"statut\": \"en_attente_fictive\", \"aucun_envoi\": true}",
+            "outil": "preparer_email_fictif",
+            "appels": [],
+            "tool_call_id": "fdaee366-1812-4fd0-90dd-51c4af7f88c2"
+          },
+          {
+            "type": "ai",
+            "contenu": "L'email fictif a été préparé avec succès. Il est en attente dans le système, sans envoi réel. Le destinataire est `revision@example.invalid` et l’objet est « Objet corrigé par le scénario de test ».",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          }
+        ],
+        "effets_locaux_nouveaux": 1
+      },
+      {
+        "decision_test_simulee": "reject",
+        "interruption": {
+          "action_requests": [
+            {
+              "name": "preparer_email_fictif",
+              "args": {
+                "destinataire": "client@example.invalid",
+                "objet": "Démonstration TP5"
+              },
+              "description": "Tool execution requires approval\n\nTool: preparer_email_fictif\nArgs: {'destinataire': 'client@example.invalid', 'objet': 'Démonstration TP5'}"
+            }
+          ],
+          "review_configs": [
+            {
+              "action_name": "preparer_email_fictif",
+              "allowed_decisions": [
+                "approve",
+                "edit",
+                "reject"
+              ]
+            }
+          ]
+        },
+        "reprise": [
+          {
+            "type": "human",
+            "contenu": "Prépare un email fictif à client@example.invalid, objet Démonstration TP5. Aucun envoi réel.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "ai",
+            "contenu": "",
+            "outil": null,
+            "appels": [
+              {
+                "name": "preparer_email_fictif",
+                "args": {
+                  "destinataire": "client@example.invalid",
+                  "objet": "Démonstration TP5"
+                },
+                "id": "66a77d03-e00c-45df-865d-037deee63a23",
+                "type": "tool_call"
+              }
+            ],
+            "tool_call_id": null
+          },
+          {
+            "type": "tool",
+            "contenu": "User rejected the tool call for `preparer_email_fictif` with reason: Rejet du scénario de test ; ne pas préparer cet email.",
+            "outil": "preparer_email_fictif",
+            "appels": [],
+            "tool_call_id": "66a77d03-e00c-45df-865d-037deee63a23"
+          },
+          {
+            "type": "ai",
+            "contenu": "D'accord, je respecte votre décision. Aucun email n’est préparé dans ce cas.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          }
+        ],
+        "effets_locaux_nouveaux": 0
+      }
+    ],
+    "emails_simules": [
+      {
+        "destinataire": "client@example.invalid",
+        "objet": "Démonstration TP5"
+      },
+      {
+        "destinataire": "revision@example.invalid",
+        "objet": "Objet corrigé par le scénario de test"
+      }
+    ],
+    "envois_reels": 0,
+    "note": "Décisions humaines simulées par le test ; interruptions et reprises LangGraph réelles."
+  },
+  "secondes": 10.548803500001668,
+  "execution_reelle": true
+}

@@ -1,0 +1,38 @@
+{
+  "date_utc": "2026-12-02T19:47:45.991648+00:00",
+  "statut": "succes",
+  "notebooks": {
+    "TP5_A_LangChain.ipynb": {
+      "cellules": 12,
+      "python": 6,
+      "erreurs": 0,
+      "sha256": "04fdcc79cb6e585db68d3fe2555b4af8d17962060631b0290a371af34db49d9c"
+    },
+    "TP5_B_LangGraph.ipynb": {
+      "cellules": 11,
+      "python": 5,
+      "erreurs": 0,
+      "sha256": "a9c624f5601f935a899856d48e9871e2588ccb22bdb027ea76dbcd6e63cbf2e6"
+    },
+    "TP5_C_MCP.ipynb": {
+      "cellules": 12,
+      "python": 6,
+      "erreurs": 0,
+      "sha256": "5cc39323a729fd84bb3bed4b8ce8cac6205e155e331f51b32608054793aac1d3"
+    },
+    "TP5_D_Systeme_Multi_Agents.ipynb": {
+      "cellules": 11,
+      "python": 5,
+      "erreurs": 0,
+      "sha256": "89c3233fc6b5592e7da5a1cac33df9bb7292ea216e37e3a2d992555f17328239"
+    }
+  },
+  "provenance_conforme": true,
+  "autres_TP_inchanges": true,
+  "fichiers_python_verifies": 39,
+  "criteres_sav_inchanges": true,
+  "controle_secrets_et_chemins": "aucune occurrence détectée dans les livrables textuels",
+  "perimetre": "Livrables TP5 ; copie locale privée des supports et caches exclue",
+  "commit_effectue": false,
+  "push_effectue": false
+}

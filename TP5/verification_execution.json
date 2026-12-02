@@ -1,0 +1,136 @@
+{
+  "date_debut_utc": "2026-12-02T19:46:57.937309+00:00",
+  "notebooks": {
+    "TP5_A_LangChain.ipynb": {
+      "statut": "succes",
+      "noyau_neuf": true,
+      "cellules": [
+        {
+          "index": 1,
+          "compteur": 1
+        },
+        {
+          "index": 3,
+          "compteur": 2
+        },
+        {
+          "index": 5,
+          "compteur": 3
+        },
+        {
+          "index": 7,
+          "compteur": 4
+        },
+        {
+          "index": 9,
+          "compteur": 5
+        },
+        {
+          "index": 10,
+          "compteur": 6
+        }
+      ],
+      "cellules_python": 6,
+      "erreurs": 0,
+      "date_fin_utc": "2026-11-28T20:10:09.728315+00:00",
+      "sha256": "04fdcc79cb6e585db68d3fe2555b4af8d17962060631b0290a371af34db49d9c"
+    },
+    "TP5_B_LangGraph.ipynb": {
+      "statut": "succes",
+      "noyau_neuf": true,
+      "cellules": [
+        {
+          "index": 1,
+          "compteur": 1
+        },
+        {
+          "index": 3,
+          "compteur": 2
+        },
+        {
+          "index": 5,
+          "compteur": 3
+        },
+        {
+          "index": 7,
+          "compteur": 4
+        },
+        {
+          "index": 9,
+          "compteur": 5
+        }
+      ],
+      "cellules_python": 5,
+      "erreurs": 0,
+      "date_fin_utc": "2026-12-02T19:47:08.666239+00:00",
+      "sha256": "a9c624f5601f935a899856d48e9871e2588ccb22bdb027ea76dbcd6e63cbf2e6"
+    },
+    "TP5_C_MCP.ipynb": {
+      "statut": "succes",
+      "noyau_neuf": true,
+      "cellules": [
+        {
+          "index": 1,
+          "compteur": 1
+        },
+        {
+          "index": 3,
+          "compteur": 2
+        },
+        {
+          "index": 5,
+          "compteur": 3
+        },
+        {
+          "index": 7,
+          "compteur": 4
+        },
+        {
+          "index": 9,
+          "compteur": 5
+        },
+        {
+          "index": 10,
+          "compteur": 6
+        }
+      ],
+      "cellules_python": 6,
+      "erreurs": 0,
+      "date_fin_utc": "2026-11-28T20:10:29.017898+00:00",
+      "sha256": "5cc39323a729fd84bb3bed4b8ce8cac6205e155e331f51b32608054793aac1d3"
+    },
+    "TP5_D_Systeme_Multi_Agents.ipynb": {
+      "statut": "succes",
+      "noyau_neuf": true,
+      "cellules": [
+        {
+          "index": 1,
+          "compteur": 1
+        },
+        {
+          "index": 3,
+          "compteur": 2
+        },
+        {
+          "index": 5,
+          "compteur": 3
+        },
+        {
+          "index": 7,
+          "compteur": 4
+        },
+        {
+          "index": 9,
+          "compteur": 5
+        }
+      ],
+      "cellules_python": 5,
+      "erreurs": 0,
+      "date_fin_utc": "2026-12-02T19:47:13.043654+00:00",
+      "sha256": "89c3233fc6b5592e7da5a1cac33df9bb7292ea216e37e3a2d992555f17328239"
+    }
+  },
+  "preuves_reelles_reutilisees": true,
+  "statut": "succes",
+  "date_fin_utc": "2026-12-02T19:47:13.065758+00:00"
+}

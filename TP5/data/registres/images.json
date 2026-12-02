@@ -1,0 +1,14 @@
+{
+  "img_px200_01": {
+    "chemin": "images/px200_papier.png",
+    "document": "manuel_px200.pdf",
+    "page": 1,
+    "figure": 1
+  },
+  "img_px200_02": {
+    "chemin": "images/px200_encre.png",
+    "document": "manuel_px200.pdf",
+    "page": 2,
+    "figure": 2
+  }
+}

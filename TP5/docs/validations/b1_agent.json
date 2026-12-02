@@ -1,0 +1,90 @@
+{
+  "signature": "5ec57677920a7447738da3a26e35d070ba2a8eafa9c9d0dc394df805cfba50ef",
+  "nom": "b1_agent",
+  "resultat": {
+    "noeuds_stream": [
+      [
+        "agent"
+      ],
+      [
+        "tools"
+      ],
+      [
+        "agent"
+      ]
+    ],
+    "messages": [
+      {
+        "type": "human",
+        "contenu": "Mon code fictif est Sable27. Calcule 18 fois 27 avec calculer.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "contenu": "",
+        "outil": null,
+        "appels": [
+          {
+            "name": "calculer",
+            "args": {
+              "a": 18,
+              "b": 27,
+              "operation": "multiplication"
+            },
+            "id": "65f51ae6-f894-4e64-b9c1-1719a68c1d7e",
+            "type": "tool_call"
+          }
+        ],
+        "tool_call_id": null
+      },
+      {
+        "type": "tool",
+        "contenu": "486.0",
+        "outil": "calculer",
+        "appels": [],
+        "tool_call_id": "65f51ae6-f894-4e64-b9c1-1719a68c1d7e"
+      },
+      {
+        "type": "ai",
+        "contenu": "Le résultat de la multiplication de 18 par 27 est **486**.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "human",
+        "contenu": "Quel est mon code fictif ?",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "contenu": "Votre code fictif est **Sable27**.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      }
+    ],
+    "thread_independant": [
+      {
+        "type": "human",
+        "contenu": "Quel est mon code fictif ?",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "contenu": "Je ne peux pas déterminer votre code fictif sans plus d'informations. Pourriez-vous me donner des détails supplémentaires, comme le contexte ou la logique du code que vous cherchez à comprendre ?",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      }
+    ]
+  },
+  "secondes": 6.184226199999102,
+  "execution_reelle": true
+}

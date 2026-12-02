@@ -1,0 +1,47 @@
+{
+  "signature": "abc175d67ffe85722c9eaca926d94cddab697c2b35c7d768eec2546448925555",
+  "nom": "b1_hitl",
+  "resultat": {
+    "scenarios": [
+      {
+        "decision_simulee": "approve",
+        "interruption": {
+          "brouillon": "Message fictif : proposition de rendez-vous pédagogique.",
+          "action": "approve/edit/reject"
+        },
+        "fin": {
+          "brouillon": "Message fictif : proposition de rendez-vous pédagogique.",
+          "approuve": true,
+          "statut": "en_attente_fictive"
+        }
+      },
+      {
+        "decision_simulee": "edit",
+        "interruption": {
+          "brouillon": "Message fictif : proposition de rendez-vous pédagogique.",
+          "action": "approve/edit/reject"
+        },
+        "fin": {
+          "brouillon": "Brouillon corrigé par la décision simulée.",
+          "approuve": true,
+          "statut": "en_attente_fictive"
+        }
+      },
+      {
+        "decision_simulee": "reject",
+        "interruption": {
+          "brouillon": "Message fictif : proposition de rendez-vous pédagogique.",
+          "action": "approve/edit/reject"
+        },
+        "fin": {
+          "brouillon": "Message fictif : proposition de rendez-vous pédagogique.",
+          "approuve": false,
+          "statut": "rejete_sans_envoi"
+        }
+      }
+    ],
+    "envois_reels": 0
+  },
+  "secondes": 0.02117039999575354,
+  "execution_reelle": true
+}

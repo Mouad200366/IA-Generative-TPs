@@ -1,0 +1,49 @@
+{
+  "requete": "LangGraph StateGraph documentation officielle",
+  "duckduckgo": {
+    "statut": "bloquee",
+    "raison": "DDGSException",
+    "tentatives": [
+      {
+        "numero": 1,
+        "erreur": "DDGSException"
+      },
+      {
+        "numero": 2,
+        "erreur": "DDGSException"
+      }
+    ],
+    "liens": []
+  },
+  "tavily": {
+    "statut": "validee",
+    "raison": null,
+    "tentatives": null,
+    "liens": [
+      {
+        "titre": "StateGraph | langgraph | LangChain Reference",
+        "url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+      },
+      {
+        "titre": "StateGraph | LangGraph.js API Reference",
+        "url": "https://langchain-ai.github.io/langgraphjs/reference/classes/langgraph.StateGraph.html"
+      },
+      {
+        "titre": "LangGraph for Beginners, Part 4: StateGraph.",
+        "url": "https://medium.com/ai-agents/langgraph-for-beginners-part-4-stategraph-794004555369"
+      }
+    ]
+  },
+  "configuration_services": {
+    "cles_presentes": {
+      "TAVILY_API_KEY": true,
+      "LANGSMITH_API_KEY": true
+    },
+    "modeles": [
+      "qwen3-vl:4b-instruct-q4_K_M",
+      "llama3.2:1b",
+      "qwen2.5:7b"
+    ],
+    "services": {}
+  }
+}

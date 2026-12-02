@@ -1,0 +1,9 @@
+{
+  "api_locale": "validee",
+  "assistants": [
+    "rag_agent"
+  ],
+  "appels": 1,
+  "reponse": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+  "statut_studio_graphique": "non_executee"
+}

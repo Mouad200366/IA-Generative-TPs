@@ -1,0 +1,36 @@
+{
+  "statut": "validee",
+  "date_observation": "2026-11-28",
+  "date_consignation": "2026-12-02",
+  "methode": "Interactions réelles dans Google Chrome via le sélecteur Windows natif, puis lecture de l'interface et prévisualisation. Observations consignées après interruption, sans nouvelle exécution.",
+  "adresse": "http://127.0.0.1:8505/",
+  "fichier": "px200_papier.png",
+  "mode": "Service après-vente",
+  "image_demo_selectionnee": "Aucune",
+  "import_natif_reel": true,
+  "previsualisation_observee": "Panneau PX-200 fictif, voyant orange et feuille barrée ; nom px200_papier.png affiché, 14.4KB.",
+  "image_ref": "upload_45fcca22640efae7c347abca",
+  "resolution_registre_verifiee": true,
+  "question": "Mon imprimante PX-200 affiche un voyant clignotant. Que signifie le pictogramme sur la photo jointe ?",
+  "categorie_affichee": "documentation",
+  "agent_affiche": "agent_documentaire",
+  "statut_affiche": "reponse_sourcee",
+  "appel_mcp_reel": {
+    "service": "rag",
+    "outil": "rag_multimodal",
+    "date_utc": "2026-11-28T20:34:25.843876+00:00",
+    "arguments_sha256": "13d27bdf9ebfdad55feca4f280d528f97378c27bcb978c9b1b72befa7a505871",
+    "question_et_nouvelle_reference_exactes": true
+  },
+  "reponse_observee": {
+    "incertitude_affichee": "Les preuves disponibles sont insuffisantes pour établir un diagnostic ou une réponse certaine.",
+    "contenu": "Extraits de manuel_px200.pdf, page 1 : voyant orange et feuille barrée, bourrage papier dans le bac arrière, procédure d'arrêt/débranchement et retrait doux, sans forcer le mécanisme.",
+    "nature_contenu": "Résumé de l'observation, distinct d'une copie littérale de la réponse complète.",
+    "references_visibles": ["S2cc65c33b225", "Sa2b3cff0ec92", "S779c3810159c"]
+  },
+  "limites": [
+    "Validation du parcours d'import et de l'intégration, sans certification du diagnostic visuel.",
+    "Les sources étaient visibles dans le texte de la réponse ; les deux panneaux de détail de ce cas n'ont pas été rouverts avant fermeture de la fenêtre. Leur fonctionnement avait été vérifié séparément.",
+    "Aucune nouvelle mesure de latence ou de pixels transmis n'est déduite de cette observation."
+  ]
+}

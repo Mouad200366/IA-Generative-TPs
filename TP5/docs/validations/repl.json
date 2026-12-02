@@ -1,0 +1,20 @@
+[
+  {
+    "programme": "somme",
+    "code_predefini": "print(5 + 9)",
+    "returncode": 0,
+    "sortie": "14\n\n",
+    "statut": "partiellement_validee",
+    "execution_libre_agent_validee": false,
+    "limite": "Programmes prédéfinis uniquement ; isolation OS complète non garantie. Outil absent des interfaces publiques."
+  },
+  {
+    "programme": "tri",
+    "code_predefini": "a=sorted([6,5,8,3,2]); b=sorted([65,15,8,13,2]); print(a,b,sum(a)+sum(b))",
+    "returncode": 0,
+    "sortie": "[2, 3, 5, 6, 8] [2, 8, 13, 15, 65] 127\n\n",
+    "statut": "partiellement_validee",
+    "execution_libre_agent_validee": false,
+    "limite": "Programmes prédéfinis uniquement ; isolation OS complète non garantie. Outil absent des interfaces publiques."
+  }
+]

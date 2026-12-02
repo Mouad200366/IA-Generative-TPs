@@ -1,0 +1,32 @@
+{
+  "statut": "validee",
+  "execution_cli_reelle": true,
+  "execution_graphique_validee": false,
+  "workflow": "tp5McpAgentWeb",
+  "transport": "httpStreamable",
+  "status_execution": "success",
+  "noeuds_executes": [
+    "Déclencheur manuel",
+    "Question",
+    "Ollama local",
+    "MCP Client Tool",
+    "AI Agent"
+  ],
+  "statuts_search": [
+    "validee"
+  ],
+  "liens": [
+    {
+      "titre": "StateGraph | langgraph | LangChain Reference",
+      "url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+    },
+    {
+      "titre": "StateGraph | LangGraph.js API Reference",
+      "url": "https://langchain-ai.github.io/langgraphjs/reference/classes/langgraph.StateGraph.html"
+    },
+    {
+      "titre": "LangGraph for Beginners, Part 4: StateGraph.",
+      "url": "https://medium.com/ai-agents/langgraph-for-beginners-part-4-stategraph-794004555369"
+    }
+  ]
+}

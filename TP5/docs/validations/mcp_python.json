@@ -1,0 +1,60 @@
+{
+  "transport": "streamable_http",
+  "outils_decouverts": [
+    "get_employee_infos",
+    "search"
+  ],
+  "appel_direct_employe": [
+    {
+      "type": "text",
+      "text": "{\n  \"name\": \"EmployeDemo\",\n  \"salary\": 23000,\n  \"seniority\": 12,\n  \"devise\": \"MAD\",\n  \"donnees_simulees\": true\n}",
+      "id": "lc_6299d217-ded4-4a30-93ca-25590f506ebe"
+    }
+  ],
+  "agent_reel": [
+    {
+      "type": "human",
+      "contenu": "Avec get_employee_infos, donne le salaire fictif et l'ancienneté de EmployeDemo.",
+      "outil": null,
+      "appels": [],
+      "tool_call_id": null
+    },
+    {
+      "type": "ai",
+      "contenu": "",
+      "outil": null,
+      "appels": [
+        {
+          "name": "get_employee_infos",
+          "args": {
+            "name": "EmployeDemo"
+          },
+          "id": "503056f2-47c6-4f9e-8f77-146757b8b182",
+          "type": "tool_call"
+        }
+      ],
+      "tool_call_id": null
+    },
+    {
+      "type": "tool",
+      "contenu": [
+        {
+          "type": "text",
+          "text": "{\n  \"name\": \"EmployeDemo\",\n  \"salary\": 23000,\n  \"seniority\": 12,\n  \"devise\": \"MAD\",\n  \"donnees_simulees\": true\n}",
+          "id": "lc_1cc5d9f5-3cf3-496d-842d-b6198516479d"
+        }
+      ],
+      "outil": "get_employee_infos",
+      "appels": [],
+      "tool_call_id": "503056f2-47c6-4f9e-8f77-146757b8b182"
+    },
+    {
+      "type": "ai",
+      "contenu": "L'employé **EmployeDemo** a un salaire fictif de **23 000 MAD** et une ancienneté de **12 ans**. Les données sont simulées, comme indiqué dans le résultat.",
+      "outil": null,
+      "appels": [],
+      "tool_call_id": null
+    }
+  ],
+  "secondes": 15.645205299995723
+}

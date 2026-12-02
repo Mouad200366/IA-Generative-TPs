@@ -1,0 +1,45 @@
+{
+  "signature": "183de05f49080f9d2acd38eb31b8dedc6f6a948999e697591113e1e7d43bb0b5",
+  "nom": "a5_guardrails",
+  "resultat": {
+    "filtrage": [
+      {
+        "type": "human",
+        "contenu": "CONTENU_INTERDIT_DEMO",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "contenu": "Requête bloquée par la règle pédagogique déterministe.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      }
+    ],
+    "pii": [
+      {
+        "type": "human",
+        "contenu": "Résume ce contact fictif sans réafficher son adresse : [REDACTED_EMAIL].",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "contenu": "Le contact fictif a été supprimé pour respecter la confidentialité. Son adresse e-mail n’est pas visible.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      }
+    ],
+    "validations_sortie": [
+      true,
+      true
+    ],
+    "schema_rejette_sortie_vide": true
+  },
+  "secondes": 1.7922020000041812,
+  "execution_reelle": true
+}

@@ -1,0 +1,78 @@
+{
+  "statut": "validee",
+  "n8n_version": "2.49.8",
+  "workflow": "tp5McpAgent",
+  "transport": "httpStreamable",
+  "execution_cli_reelle": true,
+  "execution_graphique_validee": false,
+  "noeuds_executes": [
+    "Déclencheur manuel",
+    "Question",
+    "Ollama local",
+    "MCP Client Tool",
+    "AI Agent"
+  ],
+  "sorties": [
+    {
+      "reponse": "Les informations fictives pour l'employé **EmployeDemo** sont les suivantes :\n\n- **Salaire** : 23 000 MAD  \n- **Ancienneté** : 12 ans  \n\n> *Note : Les données sont simulées et ne reflètent pas des informations réelles.*",
+      "etapes_intermediaires": [
+        {
+          "action": {
+            "tool": "MCP_Client_Tool_get_employee_infos",
+            "toolInput": {
+              "name": "EmployeDemo",
+              "tool": "MCP_Client_Tool_get_employee_infos"
+            },
+            "log": "Calling MCP Client Tool",
+            "messageLog": [
+              {
+                "lc_serializable": true,
+                "lc_kwargs": {
+                  "content": [],
+                  "tool_calls": [
+                    {
+                      "id": "110715d4-6c5f-4edc-b6af-c3c3d96c1c07",
+                      "name": "MCP_Client_Tool_get_employee_infos",
+                      "args": {
+                        "name": "EmployeDemo",
+                        "tool": "MCP_Client_Tool_get_employee_infos"
+                      },
+                      "type": "tool_call"
+                    }
+                  ],
+                  "invalid_tool_calls": [],
+                  "additional_kwargs": {},
+                  "response_metadata": {}
+                },
+                "lc_namespace": [
+                  "langchain_core",
+                  "messages"
+                ],
+                "content": [],
+                "additional_kwargs": {},
+                "response_metadata": {},
+                "type": "ai",
+                "tool_calls": [
+                  {
+                    "id": "110715d4-6c5f-4edc-b6af-c3c3d96c1c07",
+                    "name": "MCP_Client_Tool_get_employee_infos",
+                    "args": {
+                      "name": "EmployeDemo",
+                      "tool": "MCP_Client_Tool_get_employee_infos"
+                    },
+                    "type": "tool_call"
+                  }
+                ],
+                "invalid_tool_calls": []
+              }
+            ],
+            "toolCallId": "110715d4-6c5f-4edc-b6af-c3c3d96c1c07",
+            "type": "tool_call"
+          },
+          "observation": "[{\"response\":[{\"type\":\"text\",\"text\":\"{\\n  \\\"name\\\": \\\"EmployeDemo\\\",\\n  \\\"salary\\\": 23000,\\n  \\\"seniority\\\": 12,\\n  \\\"devise\\\": \\\"MAD\\\",\\n  \\\"donnees_simulees\\\": true\\n}\"}]}]"
+        }
+      ]
+    }
+  ],
+  "recherche_web": "bloquee_si_cle_absente"
+}

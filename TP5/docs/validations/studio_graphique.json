@@ -1,0 +1,27 @@
+{
+  "date_utc": "2026-11-28T20:34:22.671382+00:00",
+  "statut": "validee",
+  "parcours_graphique_reel": true,
+  "graphe_visible": [
+    "__start__",
+    "agent",
+    "tools",
+    "ancrage",
+    "__end__"
+  ],
+  "question": "Que signifie le code E17 sur la PX-200 ?",
+  "outil_visible": "rechercher_documents",
+  "appels": 1,
+  "reponse_affichee": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+  "avertissement": {
+    "cle_locale_presente_sans_valeur": true,
+    "env_resolu_correct": true,
+    "tracage_active": false,
+    "flag_langsmith": false,
+    "cause_confirmee_dans_code_installe": "flags.langsmith = bool(LANGSMITH_CONTROL_PLANE_API_KEY) and bool(TRACING)",
+    "redemarrage_necessaire": false
+  },
+  "trace_distante_langsmith_validee": false,
+  "date_consignation": "2026-12-02",
+  "methode": "Parcours graphique observé le 28 novembre : graphe, entrée, étapes tools/ancrage et réponse finale inspectés. État du thread lu ensuite sans nouvel appel au modèle."
+}

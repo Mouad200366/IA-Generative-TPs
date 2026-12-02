@@ -1,0 +1,16 @@
+{
+  "origine": "Ressources originales créées pour Hachoum Mouad avec assistance de Codex.",
+  "donnees_fictives": true,
+  "date_reference": "2026-11-27",
+  "aucune_licence_attribuee": true,
+  "limites": "Procédures de démonstration sans fabricant réel ; ne pas appliquer à un appareil réel.",
+  "sha256": {
+    "images/px200_encre.png": "46c9dc26b945f319924c74235356db43f7443ffa52af08bb0fa418f024b65b28",
+    "images/px200_papier.png": "45fcca22640efae7c347abcaec7933a7ca85f4fb67d89df4491537c0a81b6a24",
+    "manuels/manuel_px200.pdf": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+    "manuels/manuel_routeur_rx10.pdf": "92e828ac9870905484a3a44931d5fe6cb3b088f044f63ec91bf4ba508377de19",
+    "manuels/note_non_fiable.pdf": "1a4b5f4c0a1ef494d9f54eb6d4960987c611d9d980da0ae53c5f961fa7e5a440",
+    "registres/garanties.json": "67dc2dd6faab8bc3f7e6813508797bc7f71cd9ab4d5f9bfe91d58774ace0efbc",
+    "registres/images.json": "39a4eea29e5ff6f177822b8a98ccd0284333a769ed77daa4a7982819679a238d"
+  }
+}

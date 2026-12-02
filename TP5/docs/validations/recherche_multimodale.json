@@ -1,0 +1,591 @@
+{
+  "signature": "48366dec14a7eb9d984e0cf707b646424c69280b9ccd4df43ff237dd94ba581f",
+  "nom": "recherche_multimodale",
+  "resultat": {
+    "modes": [
+      {
+        "mode": "texte_texte",
+        "texte": "Que signifie le code E17 de la PX-200 ?",
+        "image_ref": null,
+        "sources": [
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:3:0",
+            "reference": "S22a6d72f9b46",
+            "contenu": "px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. nettoyage extérieur : chiffon sec, app",
+            "metadata": {
+              "page": 3,
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_003.txt",
+              "fragment": 0,
+              "embedding_config": "caaa42f65947",
+              "tokens": 60,
+              "type": "texte",
+              "pdf": "manuel_px200.pdf",
+              "debut_token": 0,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6"
+            },
+            "similarites": {
+              "texte": 0.5836808085441589
+            },
+            "score_fusion": 0.015873015873015872,
+            "identifiants_exacts": [
+              "E17",
+              "PX200"
+            ],
+            "rang": 1,
+            "similarite_cosinus": 0.5836808085441589,
+            "classement": "priorité lexicale exacte + cosinus CLIP"
+          }
+        ],
+        "execution_reelle": true
+      },
+      {
+        "mode": "texte_image",
+        "texte": "Voyant orange et pictogramme feuille barrée",
+        "image_ref": null,
+        "sources": [
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:image:1:915779cbcbe112425042a8cb3bd5ea59e02994358f6df82903df5c93b0602f95",
+            "reference": "S194524cd2d05",
+            "contenu": "Figure 1",
+            "metadata": {
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001_figure_1.png",
+              "type": "image",
+              "embedding_config": "caaa42f65947",
+              "figure": 1,
+              "methode": "rendu_region",
+              "pdf": "manuel_px200.pdf",
+              "page": 1,
+              "fragment": -1,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6"
+            },
+            "similarites": {
+              "texte": 0.27128690481185913
+            },
+            "score_fusion": 0.01639344262295082,
+            "rang": 1,
+            "similarite_cosinus": 0.27128690481185913,
+            "classement": "cosinus CLIP"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:image:2:fa8db6f961b2e8c7777097f15f60e9dc4d0fde7191a27f48f812cb3821de1d57",
+            "reference": "Sa21ee6af8502",
+            "contenu": "Figure 2",
+            "metadata": {
+              "type": "image",
+              "pdf": "manuel_px200.pdf",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002_figure_2.png",
+              "page": 2,
+              "methode": "rendu_region",
+              "embedding_config": "caaa42f65947",
+              "figure": 2,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "fragment": -1
+            },
+            "similarites": {
+              "texte": 0.26526957750320435
+            },
+            "score_fusion": 0.016129032258064516,
+            "rang": 2,
+            "similarite_cosinus": 0.26526957750320435,
+            "classement": "cosinus CLIP"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:0",
+            "reference": "S2cc65c33b225",
+            "contenu": "px-200 : alimentation et papier document pedagogique fictif - aucun fabricant réel la px-200 est une imprimante fictive de démonstration. voyant orange clignotant et pictogramme feuille barrée :",
+            "metadata": {
+              "debut_token": 0,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "page": 1,
+              "pdf": "manuel_px200.pdf",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "fragment": 0,
+              "embedding_config": "caaa42f65947",
+              "tokens": 60,
+              "type": "texte"
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:1",
+            "reference": "Sa2b3cff0ec92",
+            "contenu": "et pictogramme feuille barrée : bourrage papier dans le bac arrière (figure 1). procédure fictive : éteindre et débrancher, ouvrir le bac arrière, retirer doucement la feuille coincée puis refermer",
+            "metadata": {
+              "pdf": "manuel_px200.pdf",
+              "embedding_config": "caaa42f65947",
+              "type": "texte",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "page": 1,
+              "tokens": 60,
+              "fragment": 1,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "debut_token": 50
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:2",
+            "reference": "S779c3810159c",
+            "contenu": "la feuille coincée puis refermer avant remise en marche. ne jamais forcer un mécanisme. contacter le sav si le signal persiste. figure 1 : feuille barrée, voyant orange - bourrage papier. tp5 - corpus original fic",
+            "metadata": {
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "fragment": 2,
+              "page": 1,
+              "debut_token": 100,
+              "embedding_config": "caaa42f65947",
+              "pdf": "manuel_px200.pdf",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "tokens": 60,
+              "type": "texte"
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:3",
+            "reference": "S30e17b85e2a2",
+            "contenu": "rage papier. tp5 - corpus original fictif - page 1",
+            "metadata": {
+              "fragment": 3,
+              "tokens": 14,
+              "pdf": "manuel_px200.pdf",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "embedding_config": "caaa42f65947",
+              "type": "texte",
+              "debut_token": 150,
+              "page": 1
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:2:0",
+            "reference": "S25cb6898bcc6",
+            "contenu": "px-200 : cartouche et encre document pedagogique fictif - aucun fabricant réel voyant bleu clignotant et pictogramme goutte : niveau encre bas (figure 2). ce signal ne désigne pas un bourrage",
+            "metadata": {
+              "debut_token": 0,
+              "pdf": "manuel_px200.pdf",
+              "page": 2,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "type": "texte",
+              "tokens": 60,
+              "fragment": 0,
+              "embedding_config": "caaa42f65947",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002.txt"
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:2:1",
+            "reference": "S1db8fee08b3c",
+            "contenu": "ce signal ne désigne pas un bourrage papier. procédure fictive : terminer la tâche puis remplacer la cartouche px-c10 selon la notice locale ; ne pas ouvrir le bac papier pour ce signal. une g",
+            "metadata": {
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "embedding_config": "caaa42f65947",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002.txt",
+              "page": 2,
+              "tokens": 60,
+              "pdf": "manuel_px200.pdf",
+              "type": "texte",
+              "debut_token": 50,
+              "fragment": 1
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:2:2",
+            "reference": "Sa1ee5483e2bf",
+            "contenu": "le bac papier pour ce signal. une goutte affichée sans clignotement indique seulement le menu encre. figure 2 : goutte, voyant bleu - niveau encre bas. tp5 - corpus original fictif - page 2",
+            "metadata": {
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002.txt",
+              "embedding_config": "caaa42f65947",
+              "pdf": "manuel_px200.pdf",
+              "fragment": 2,
+              "page": 2,
+              "debut_token": 100,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "tokens": 58,
+              "type": "texte"
+            },
+            "origine": "texte de la page de figure"
+          }
+        ],
+        "execution_reelle": true
+      },
+      {
+        "mode": "image_texte",
+        "texte": "",
+        "image_ref": "img_px200_01",
+        "sources": [
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:1",
+            "reference": "Sa2b3cff0ec92",
+            "contenu": "et pictogramme feuille barrée : bourrage papier dans le bac arrière (figure 1). procédure fictive : éteindre et débrancher, ouvrir le bac arrière, retirer doucement la feuille coincée puis refermer",
+            "metadata": {
+              "type": "texte",
+              "embedding_config": "caaa42f65947",
+              "pdf": "manuel_px200.pdf",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "debut_token": 50,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "page": 1,
+              "fragment": 1,
+              "tokens": 60
+            },
+            "similarites": {
+              "image": 0.3510577082633972
+            },
+            "score_fusion": 0.01639344262295082,
+            "rang": 1,
+            "similarite_cosinus": 0.3510577082633972,
+            "classement": "cosinus CLIP"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:0",
+            "reference": "S2cc65c33b225",
+            "contenu": "px-200 : alimentation et papier document pedagogique fictif - aucun fabricant réel la px-200 est une imprimante fictive de démonstration. voyant orange clignotant et pictogramme feuille barrée :",
+            "metadata": {
+              "type": "texte",
+              "page": 1,
+              "embedding_config": "caaa42f65947",
+              "tokens": 60,
+              "fragment": 0,
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "debut_token": 0,
+              "pdf": "manuel_px200.pdf",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6"
+            },
+            "similarites": {
+              "image": 0.3235737085342407
+            },
+            "score_fusion": 0.016129032258064516,
+            "rang": 2,
+            "similarite_cosinus": 0.3235737085342407,
+            "classement": "cosinus CLIP"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:2:0",
+            "reference": "S25cb6898bcc6",
+            "contenu": "px-200 : cartouche et encre document pedagogique fictif - aucun fabricant réel voyant bleu clignotant et pictogramme goutte : niveau encre bas (figure 2). ce signal ne désigne pas un bourrage",
+            "metadata": {
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002.txt",
+              "debut_token": 0,
+              "page": 2,
+              "pdf": "manuel_px200.pdf",
+              "embedding_config": "caaa42f65947",
+              "fragment": 0,
+              "type": "texte",
+              "tokens": 60,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6"
+            },
+            "similarites": {
+              "image": 0.3234879970550537
+            },
+            "score_fusion": 0.015873015873015872,
+            "rang": 3,
+            "similarite_cosinus": 0.3234879970550537,
+            "classement": "cosinus CLIP"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:2:1",
+            "reference": "S1db8fee08b3c",
+            "contenu": "ce signal ne désigne pas un bourrage papier. procédure fictive : terminer la tâche puis remplacer la cartouche px-c10 selon la notice locale ; ne pas ouvrir le bac papier pour ce signal. une g",
+            "metadata": {
+              "page": 2,
+              "pdf": "manuel_px200.pdf",
+              "type": "texte",
+              "fragment": 1,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "tokens": 60,
+              "debut_token": 50,
+              "embedding_config": "caaa42f65947",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002.txt"
+            },
+            "similarites": {
+              "image": 0.30967235565185547
+            },
+            "score_fusion": 0.015625,
+            "rang": 4,
+            "similarite_cosinus": 0.30967235565185547,
+            "classement": "cosinus CLIP"
+          }
+        ],
+        "execution_reelle": true
+      },
+      {
+        "mode": "image_image",
+        "texte": "",
+        "image_ref": "img_px200_01",
+        "sources": [
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:image:1:915779cbcbe112425042a8cb3bd5ea59e02994358f6df82903df5c93b0602f95",
+            "reference": "S194524cd2d05",
+            "contenu": "Figure 1",
+            "metadata": {
+              "fragment": -1,
+              "embedding_config": "caaa42f65947",
+              "type": "image",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "figure": 1,
+              "page": 1,
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001_figure_1.png",
+              "methode": "rendu_region",
+              "pdf": "manuel_px200.pdf"
+            },
+            "similarites": {
+              "image": 0.5705611705780029
+            },
+            "score_fusion": 0.01639344262295082,
+            "rang": 1,
+            "similarite_cosinus": 0.5705611705780029,
+            "classement": "cosinus CLIP"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:image:2:fa8db6f961b2e8c7777097f15f60e9dc4d0fde7191a27f48f812cb3821de1d57",
+            "reference": "Sa21ee6af8502",
+            "contenu": "Figure 2",
+            "metadata": {
+              "methode": "rendu_region",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002_figure_2.png",
+              "pdf": "manuel_px200.pdf",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "page": 2,
+              "type": "image",
+              "figure": 2,
+              "embedding_config": "caaa42f65947",
+              "fragment": -1
+            },
+            "similarites": {
+              "image": 0.5146275758743286
+            },
+            "score_fusion": 0.016129032258064516,
+            "rang": 2,
+            "similarite_cosinus": 0.5146275758743286,
+            "classement": "cosinus CLIP"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:0",
+            "reference": "S2cc65c33b225",
+            "contenu": "px-200 : alimentation et papier document pedagogique fictif - aucun fabricant réel la px-200 est une imprimante fictive de démonstration. voyant orange clignotant et pictogramme feuille barrée :",
+            "metadata": {
+              "tokens": 60,
+              "page": 1,
+              "fragment": 0,
+              "pdf": "manuel_px200.pdf",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "debut_token": 0,
+              "type": "texte",
+              "embedding_config": "caaa42f65947",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt"
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:1",
+            "reference": "Sa2b3cff0ec92",
+            "contenu": "et pictogramme feuille barrée : bourrage papier dans le bac arrière (figure 1). procédure fictive : éteindre et débrancher, ouvrir le bac arrière, retirer doucement la feuille coincée puis refermer",
+            "metadata": {
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "tokens": 60,
+              "type": "texte",
+              "page": 1,
+              "embedding_config": "caaa42f65947",
+              "debut_token": 50,
+              "fragment": 1,
+              "pdf": "manuel_px200.pdf",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt"
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:2",
+            "reference": "S779c3810159c",
+            "contenu": "la feuille coincée puis refermer avant remise en marche. ne jamais forcer un mécanisme. contacter le sav si le signal persiste. figure 1 : feuille barrée, voyant orange - bourrage papier. tp5 - corpus original fic",
+            "metadata": {
+              "debut_token": 100,
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "type": "texte",
+              "fragment": 2,
+              "tokens": 60,
+              "page": 1,
+              "pdf": "manuel_px200.pdf",
+              "embedding_config": "caaa42f65947",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6"
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:3",
+            "reference": "S30e17b85e2a2",
+            "contenu": "rage papier. tp5 - corpus original fictif - page 1",
+            "metadata": {
+              "tokens": 14,
+              "page": 1,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "embedding_config": "caaa42f65947",
+              "pdf": "manuel_px200.pdf",
+              "type": "texte",
+              "fragment": 3,
+              "debut_token": 150
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:2:0",
+            "reference": "S25cb6898bcc6",
+            "contenu": "px-200 : cartouche et encre document pedagogique fictif - aucun fabricant réel voyant bleu clignotant et pictogramme goutte : niveau encre bas (figure 2). ce signal ne désigne pas un bourrage",
+            "metadata": {
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002.txt",
+              "page": 2,
+              "tokens": 60,
+              "type": "texte",
+              "debut_token": 0,
+              "pdf": "manuel_px200.pdf",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "embedding_config": "caaa42f65947",
+              "fragment": 0
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:2:1",
+            "reference": "S1db8fee08b3c",
+            "contenu": "ce signal ne désigne pas un bourrage papier. procédure fictive : terminer la tâche puis remplacer la cartouche px-c10 selon la notice locale ; ne pas ouvrir le bac papier pour ce signal. une g",
+            "metadata": {
+              "fragment": 1,
+              "type": "texte",
+              "debut_token": 50,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "embedding_config": "caaa42f65947",
+              "page": 2,
+              "pdf": "manuel_px200.pdf",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002.txt",
+              "tokens": 60
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:2:2",
+            "reference": "Sa1ee5483e2bf",
+            "contenu": "le bac papier pour ce signal. une goutte affichée sans clignotement indique seulement le menu encre. figure 2 : goutte, voyant bleu - niveau encre bas. tp5 - corpus original fictif - page 2",
+            "metadata": {
+              "fragment": 2,
+              "pdf": "manuel_px200.pdf",
+              "tokens": 58,
+              "embedding_config": "caaa42f65947",
+              "debut_token": 100,
+              "type": "texte",
+              "page": 2,
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_002.txt",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6"
+            },
+            "origine": "texte de la page de figure"
+          }
+        ],
+        "execution_reelle": true
+      },
+      {
+        "mode": "hybride",
+        "texte": "Quelle procédure pour ce voyant ?",
+        "image_ref": "img_px200_01",
+        "sources": [
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:image:1:915779cbcbe112425042a8cb3bd5ea59e02994358f6df82903df5c93b0602f95",
+            "reference": "S194524cd2d05",
+            "contenu": "Figure 1",
+            "metadata": {
+              "pdf": "manuel_px200.pdf",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001_figure_1.png",
+              "page": 1,
+              "fragment": -1,
+              "type": "image",
+              "figure": 1,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "embedding_config": "caaa42f65947",
+              "methode": "rendu_region"
+            },
+            "similarites": {
+              "image": 0.5705611705780029
+            },
+            "score_fusion": 0.01639344262295082,
+            "rang": 1,
+            "similarite_cosinus": 0.5705611705780029,
+            "classement": "cosinus CLIP"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:0",
+            "reference": "S2cc65c33b225",
+            "contenu": "px-200 : alimentation et papier document pedagogique fictif - aucun fabricant réel la px-200 est une imprimante fictive de démonstration. voyant orange clignotant et pictogramme feuille barrée :",
+            "metadata": {
+              "fragment": 0,
+              "embedding_config": "caaa42f65947",
+              "tokens": 60,
+              "pdf": "manuel_px200.pdf",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "page": 1,
+              "type": "texte",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "debut_token": 0
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:1",
+            "reference": "Sa2b3cff0ec92",
+            "contenu": "et pictogramme feuille barrée : bourrage papier dans le bac arrière (figure 1). procédure fictive : éteindre et débrancher, ouvrir le bac arrière, retirer doucement la feuille coincée puis refermer",
+            "metadata": {
+              "pdf": "manuel_px200.pdf",
+              "fragment": 1,
+              "tokens": 60,
+              "page": 1,
+              "debut_token": 50,
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "embedding_config": "caaa42f65947",
+              "type": "texte"
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:2",
+            "reference": "S779c3810159c",
+            "contenu": "la feuille coincée puis refermer avant remise en marche. ne jamais forcer un mécanisme. contacter le sav si le signal persiste. figure 1 : feuille barrée, voyant orange - bourrage papier. tp5 - corpus original fic",
+            "metadata": {
+              "tokens": 60,
+              "pdf": "manuel_px200.pdf",
+              "debut_token": 100,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "page": 1,
+              "fragment": 2,
+              "embedding_config": "caaa42f65947",
+              "type": "texte",
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt"
+            },
+            "origine": "texte de la page de figure"
+          },
+          {
+            "id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6:texte:1:3",
+            "reference": "S30e17b85e2a2",
+            "contenu": "rage papier. tp5 - corpus original fictif - page 1",
+            "metadata": {
+              "tokens": 14,
+              "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+              "type": "texte",
+              "fragment": 3,
+              "source": "extracted/fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6/page_001.txt",
+              "debut_token": 150,
+              "page": 1,
+              "pdf": "manuel_px200.pdf",
+              "embedding_config": "caaa42f65947"
+            },
+            "origine": "texte de la page de figure"
+          }
+        ],
+        "execution_reelle": true
+      }
+    ],
+    "limite": "Les images de requête identiques aux figures du corpus constituent des contrôles de cohérence, pas un test de généralisation visuelle."
+  },
+  "secondes": 0.864864100003615,
+  "execution_reelle": true
+}

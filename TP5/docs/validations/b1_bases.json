@@ -1,0 +1,78 @@
+{
+  "signature": "7cd565cbc18bd00f2312b7733251c1617c8b39233a2572c82d1d451e565ef9e8",
+  "nom": "b1_bases",
+  "resultat": {
+    "simple": {
+      "messages": [
+        {
+          "type": "human",
+          "contenu": "bonjour",
+          "outil": null,
+          "appels": [],
+          "tool_call_id": null
+        },
+        {
+          "type": "ai",
+          "contenu": "RUOJNOB",
+          "outil": null,
+          "appels": [],
+          "tool_call_id": null
+        }
+      ],
+      "compteur": 1
+    },
+    "branches_rh": [
+      {
+        "age": 23,
+        "salaire": 20000,
+        "decision": "standard"
+      },
+      {
+        "age": 55,
+        "salaire": 65000,
+        "decision": "validation_forcee"
+      }
+    ],
+    "dossier": {
+      "restants": 0,
+      "rappels": 4,
+      "statut": "valide"
+    },
+    "streaming_dossier": [
+      {
+        "verifier": {
+          "statut": "incomplet"
+        }
+      },
+      {
+        "rappeler": {
+          "restants": 1,
+          "rappels": 1
+        }
+      },
+      {
+        "verifier": {
+          "statut": "incomplet"
+        }
+      },
+      {
+        "rappeler": {
+          "restants": 0,
+          "rappels": 2
+        }
+      },
+      {
+        "verifier": {
+          "statut": "complet"
+        }
+      },
+      {
+        "valider": {
+          "statut": "valide"
+        }
+      }
+    ]
+  },
+  "secondes": 0.04223140000249259,
+  "execution_reelle": true
+}

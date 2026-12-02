@@ -1,0 +1,32 @@
+{
+  "statut": "validee",
+  "agent_python_reel": true,
+  "transport": "streamable_http",
+  "appels": [
+    {
+      "name": "search",
+      "args": {
+        "query": "LangGraph StateGraph documentation officielle"
+      },
+      "id": "ac31fafb-3c63-4d94-a619-31aa128eca48",
+      "type": "tool_call"
+    }
+  ],
+  "statuts_search": [
+    "validee"
+  ],
+  "liens": [
+    {
+      "titre": "StateGraph | langgraph | LangChain Reference",
+      "url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+    },
+    {
+      "titre": "StateGraph | LangGraph.js API Reference",
+      "url": "https://langchain-ai.github.io/langgraphjs/reference/classes/langgraph.StateGraph.html"
+    },
+    {
+      "titre": "LangGraph for Beginners, Part 4: StateGraph.",
+      "url": "https://medium.com/ai-agents/langgraph-for-beginners-part-4-stategraph-794004555369"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "signature": "2a4073ab8d2d3d8a13c84957c219f18698df971f4d8cbb6512f529d3467cda46",
+  "nom": "a6_rag",
+  "resultat": {
+    "architecture": "create_agent + retriever outil + InMemorySaver",
+    "questions": [
+      {
+        "question": "Que signifie le code E17 de la PX-200 ?",
+        "texte": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+        "messages": [
+          {
+            "type": "human",
+            "contenu": "Que signifie le code E17 de la PX-200 ?",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "ai",
+            "contenu": "",
+            "outil": null,
+            "appels": [
+              {
+                "name": "rechercher_documents",
+                "args": {
+                  "query": "code d'erreur E17",
+                  "document": "manuel_px200.pdf"
+                },
+                "id": "471000af-68ad-4c76-b8ae-48d2da5ec870",
+                "type": "tool_call"
+              }
+            ],
+            "tool_call_id": null
+          },
+          {
+            "type": "tool",
+            "contenu": "[S22a6d72f9b46] Document : manuel_px200.pdf ; page : 3 ; type : texte\npx-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. nettoyage extérieur : chiffon sec, app",
+            "outil": "rechercher_documents",
+            "appels": [],
+            "tool_call_id": "471000af-68ad-4c76-b8ae-48d2da5ec870"
+          },
+          {
+            "type": "ai",
+            "contenu": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          }
+        ],
+        "controle_documentaire": {
+          "constat": "preuves_suffisantes",
+          "passages": [
+            {
+              "reference": "S22a6d72f9b46",
+              "extrait": "px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac."
+            }
+          ],
+          "rejets": [],
+          "methode": "Phrases contenant les identifiants techniques exacts et phrase adjacente ; extraction sans diagnostic généré.",
+          "limite": "Une citation exacte ne garantit pas à elle seule sa pertinence ou l'exhaustivité ; relecture qualitative distincte.",
+          "identifiants": [
+            "E17",
+            "PX200"
+          ]
+        },
+        "brouillon_documentaire": "Le code E17 sur la PX-200 signifie que le bac papier n’est pas correctement fermé. Selon le manuel (page 3, [S22a6d72f9b46]), il faut fermer complètement le bac pour résoudre l’erreur. Le texte mentionne également un nettoyage extérieur avec un chiffon sec, mais cela ne concerne pas directement ce code d'erreur."
+      },
+      {
+        "question": "Quelle action dois-je effectuer pour résoudre ce problème ?",
+        "texte": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+        "messages": [
+          {
+            "type": "human",
+            "contenu": "Que signifie le code E17 de la PX-200 ?",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "ai",
+            "contenu": "",
+            "outil": null,
+            "appels": [
+              {
+                "name": "rechercher_documents",
+                "args": {
+                  "query": "code d'erreur E17",
+                  "document": "manuel_px200.pdf"
+                },
+                "id": "471000af-68ad-4c76-b8ae-48d2da5ec870",
+                "type": "tool_call"
+              }
+            ],
+            "tool_call_id": null
+          },
+          {
+            "type": "tool",
+            "contenu": "[S22a6d72f9b46] Document : manuel_px200.pdf ; page : 3 ; type : texte\npx-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. nettoyage extérieur : chiffon sec, app",
+            "outil": "rechercher_documents",
+            "appels": [],
+            "tool_call_id": "471000af-68ad-4c76-b8ae-48d2da5ec870"
+          },
+          {
+            "type": "ai",
+            "contenu": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "human",
+            "contenu": "Quelle action dois-je effectuer pour résoudre ce problème ?",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "ai",
+            "contenu": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          }
+        ],
+        "controle_documentaire": {
+          "constat": "preuves_suffisantes",
+          "passages": [
+            {
+              "reference": "S22a6d72f9b46",
+              "extrait": "px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac."
+            }
+          ],
+          "rejets": [],
+          "methode": "Phrases contenant les identifiants techniques exacts et phrase adjacente ; extraction sans diagnostic généré.",
+          "limite": "Une citation exacte ne garantit pas à elle seule sa pertinence ou l'exhaustivité ; relecture qualitative distincte.",
+          "identifiants": [
+            "E17",
+            "PX200"
+          ]
+        },
+        "brouillon_documentaire": "Pour résoudre l’erreur E17 sur la PX-200, selon le document [S22a6d72f9b46] manuel_px200.pdf (page 3), il faut **fermer complètement le bac**. Aucun autre traitement ou action n’est mentionné dans les sources disponibles."
+      },
+      {
+        "question": "Selon les manuels, quelle est la capitale de la Norvège ?",
+        "texte": "Les preuves disponibles sont insuffisantes pour établir un diagnostic ou une réponse certaine.",
+        "messages": [
+          {
+            "type": "human",
+            "contenu": "Que signifie le code E17 de la PX-200 ?",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "ai",
+            "contenu": "",
+            "outil": null,
+            "appels": [
+              {
+                "name": "rechercher_documents",
+                "args": {
+                  "query": "code d'erreur E17",
+                  "document": "manuel_px200.pdf"
+                },
+                "id": "471000af-68ad-4c76-b8ae-48d2da5ec870",
+                "type": "tool_call"
+              }
+            ],
+            "tool_call_id": null
+          },
+          {
+            "type": "tool",
+            "contenu": "[S22a6d72f9b46] Document : manuel_px200.pdf ; page : 3 ; type : texte\npx-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. nettoyage extérieur : chiffon sec, app",
+            "outil": "rechercher_documents",
+            "appels": [],
+            "tool_call_id": "471000af-68ad-4c76-b8ae-48d2da5ec870"
+          },
+          {
+            "type": "ai",
+            "contenu": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "human",
+            "contenu": "Quelle action dois-je effectuer pour résoudre ce problème ?",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "ai",
+            "contenu": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "human",
+            "contenu": "Selon les manuels, quelle est la capitale de la Norvège ?",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          },
+          {
+            "type": "ai",
+            "contenu": "Les preuves disponibles sont insuffisantes pour établir un diagnostic ou une réponse certaine.",
+            "outil": null,
+            "appels": [],
+            "tool_call_id": null
+          }
+        ],
+        "controle_documentaire": {
+          "constat": "preuves_insuffisantes",
+          "passages": [],
+          "rejets": [],
+          "methode": "Sélection LLM, vérification déterministe des références et extraits ; restitution sans paraphrase factuelle.",
+          "limite": "Une citation exacte ne garantit pas à elle seule sa pertinence ou l'exhaustivité ; relecture qualitative distincte.",
+          "images_verificateur_transmises": 0
+        },
+        "brouillon_documentaire": "Aucun document consulté ne contient d'information sur la capitale de la Norvège. La question dépasse le corpus disponible et n’est pas couverte par les manuels fictifs fournis."
+      }
+    ]
+  },
+  "secondes": 42.64689969999745,
+  "execution_reelle": true
+}

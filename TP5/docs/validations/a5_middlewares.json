@@ -1,0 +1,99 @@
+{
+  "signature": "1abc314d12462d761dcf1abcb3988af3cb2c8817aee300fbc1b24964337bf5f7",
+  "nom": "a5_middlewares",
+  "resultat": {
+    "modeles_selectionnes": [
+      "llama3.2:1b",
+      "qwen3-vl:4b-instruct-q4_K_M"
+    ],
+    "prompts_effectifs": [
+      "Assistant pédagogique. Explique simplement en deux phrases sans jargon.",
+      "Assistant pédagogique. Donne une explication technique concise avec le terme attention causale."
+    ],
+    "hooks_observes": [
+      "before_agent",
+      "before_model",
+      "after_model",
+      "after_agent",
+      "before_agent",
+      "before_model",
+      "after_model",
+      "after_agent"
+    ],
+    "debutant": [
+      {
+        "type": "human",
+        "contenu": "Explique un agent conversationnel.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "contenu": "Un agent de conversationnel est une personne qui utilise des techniques spéciales pour aider les gens à communiquer efficacement et à résoudre leurs problèmes. Il peut utiliser des questions, des réponses, des gestes et des expressions faciales pour échanger des informations et trouver des solutions ensemble.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      }
+    ],
+    "expert": [
+      {
+        "type": "human",
+        "contenu": "Explique un agent conversationnel.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "contenu": "Un **agent conversationnel** (ou *conversational agent*) est un système informatique capable de simuler une interaction humaine en répondant à des questions, en échangeant des informations ou en exécutant des tâches via une interface de dialogue — souvent textuelle ou vocale.\n\n---\n\n### 🔍 **Fonctionnement fondamental :**\n\nIl utilise des techniques d’**intelligence artificielle**, notamment :\n\n- **Traitement du langage naturel (NLP)** pour comprendre l’input utilisateur.\n- **Modèles de langage** (comme GPT, BERT) pour générer des réponses pertinentes.\n- **Reconnaissance vocale / écriture** pour interpréter les entrées.\n- **Systèmes d’état et de mémoire contextuelle** pour garder le fil de la conversation",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      }
+    ],
+    "erreur_reelle": [
+      {
+        "type": "human",
+        "contenu": "Utilise calculer pour la division de 5 par 0.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      },
+      {
+        "type": "ai",
+        "contenu": "",
+        "outil": null,
+        "appels": [
+          {
+            "name": "calculer",
+            "args": {
+              "a": 5,
+              "b": 0,
+              "operation": "division"
+            },
+            "id": "cced6767-0de3-4169-8cc2-9ea198f3ae1d",
+            "type": "tool_call"
+          }
+        ],
+        "tool_call_id": null
+      },
+      {
+        "type": "tool",
+        "contenu": "Erreur contrôlée : ZeroDivisionError. Corriger les paramètres sans réessayer en boucle.",
+        "outil": "calculer",
+        "appels": [],
+        "tool_call_id": "cced6767-0de3-4169-8cc2-9ea198f3ae1d"
+      },
+      {
+        "type": "ai",
+        "contenu": "L'opération de division par zéro n'est pas définie mathématiquement et provoque une erreur. Veuillez fournir un diviseur différent de zéro pour effectuer la division.",
+        "outil": null,
+        "appels": [],
+        "tool_call_id": null
+      }
+    ]
+  },
+  "secondes": 27.564765800001624,
+  "execution_reelle": true
+}

@@ -2,8 +2,8 @@
 
 Ce dépôt regroupe les cinq travaux pratiques du module **IA Générative Multimodale**.
 Il rassemble les notebooks, les explications, les résultats d'expérimentation et
-les fichiers nécessaires à leur reproduction. Les sujets seront ajoutés au fur
-et à mesure de la progression du module, conformément aux consignes du professeur.
+les fichiers nécessaires à leur reproduction. Les cinq TPs sont réalisés et publiés,
+avec leurs résultats, références et limites scientifiques respectifs.
 
 Le premier TP porte sur les bases de PyTorch et l'apprentissage supervisé :
 manipulation des données, construction de réseaux, entraînement, évaluation et
@@ -12,12 +12,13 @@ modèles génératifs et multimodaux.
 
 ## Technologies utilisées
 
-- **Python 3.12** pour le TP1 et **Python 3.11 avec UV** pour les TP2, TP3 et TP4 ; notebooks Jupyter.
+- **Python 3.12** pour le TP1 et **Python 3.11 avec UV** pour les TP2 à TP5 ; notebooks Jupyter.
 - **PyTorch** et **torchvision** pour les modèles, l'entraînement et MNIST.
 - **CUDA** si un GPU compatible est disponible ; exécution sur CPU sinon.
 - **NumPy** et **scikit-learn** pour les données Iris, leur préparation et les métriques.
 - **Matplotlib** pour les graphiques et matrices de confusion.
 - **nbformat** et **nbclient** pour la création, la validation et l'exécution des notebooks.
+- **LangChain**, **LangGraph**, **MCP Streamable HTTP**, **Ollama**, **Streamlit** et **n8n** pour les agents du TP5.
 
 Les versions utilisées pour le TP1 sont indiquées dans
 [`TP1-Bases-PyTorch/requirements.txt`](TP1-Bases-PyTorch/requirements.txt).
@@ -30,7 +31,7 @@ Les versions utilisées pour le TP1 sont indiquées dans
 | TP2 | Modèles génératifs PyTorch : MNIST, AE et VAE | Terminé, exécuté et vérifié | [Notebook](TP2/TP2_Modeles_Generatifs.ipynb) · [Documentation](TP2/README.md) |
 | TP3 | RAG multimodal et agentique | Terminé, exécuté et vérifié | [Notebook](TP3/TP3_RAG_Multimodal_Agentique.ipynb) · [Documentation](TP3/README.md) |
 | TP4 | Architecture Transformer : RNN, LSTM, GPT et BERT | Terminé, exécuté et vérifié | [Notebook](TP4/TP4_Architecture_Transformer.ipynb) · [Documentation](TP4/README.md) |
-| TP5 | À définir selon les consignes | À venir | [Dossier TP5](TP5/README.md) |
+| TP5 | LangChain, LangGraph, MCP et systèmes multi-agents | Terminé, exécuté et vérifié, avec limites documentées | [Quatre notebooks et documentation](TP5/README.md) |
 
 ## Organisation du dépôt
 
@@ -66,7 +67,15 @@ IA-Generative-TPs/
 │   ├── poids/ / figures/ / tests/
 │   ├── pyproject.toml / uv.lock / .python-version
 │   └── README.md / SOURCES.md / resultats_tp4.json
-└── TP5/README.md
+└── TP5/
+    ├── TP5_A_LangChain.ipynb / TP5_B_LangGraph.ipynb
+    ├── TP5_C_MCP.ipynb / TP5_D_Systeme_Multi_Agents.ipynb
+    ├── src/ / scripts/ / tests/ / docs/
+    ├── app.py / studio_graph.py / langgraph.json
+    ├── mcp_demo_server.py / mcp_rag_server.py / n8n/
+    ├── data/manuels/ / data/images/ / data/registres/
+    ├── pyproject.toml / uv.lock / .python-version / .env.example
+    └── README.md / SOURCES.md / resultats_tp5.json
 ```
 
 Les 11 graphiques du TP1 sont intégrés au notebook. Aucun fichier de figure
@@ -217,8 +226,48 @@ Depuis `TP4`, utiliser `uv sync --locked`, puis `uv run python preparer_ressourc
 et `uv run python executer_notebook.py` pour reproduire les expériences. Le notebook,
 les graphiques, les petits poids et les résultats sont déjà disponibles pour consultation.
 
-Les instructions ci-dessous concernent le **TP1** ; le TP2 possède ses propres
-dépendances et son propre environnement.
+## TP5 — LangChain, LangGraph, MCP et systèmes multi-agents
+
+Le TP5 adapte les supports du **Pr. Mohamed Youssfi** avec des modèles Ollama
+locaux et des manuels, images, employés et garanties entièrement fictifs.
+
+| Partie | Notebook exécuté |
+|---|---|
+| A — LangChain : agents, mémoire, outils, middlewares et HITL | [LangChain](TP5/TP5_A_LangChain.ipynb) |
+| B — LangGraph : état, routage, outils et RAG explicite | [LangGraph](TP5/TP5_B_LangGraph.ipynb) |
+| C — MCP Streamable HTTP, client Python et workflow n8n | [MCP](TP5/TP5_C_MCP.ipynb) |
+| D — Service après-vente multimodal multi-agents | [Synthèse SAV](TP5/TP5_D_Systeme_Multi_Agents.ipynb) |
+
+Un index commun PyMuPDF/OpenCLIP/Chroma contient **5 pages, 16 fragments textuels
+et 2 figures**. La recherche combine CLIP et identifiants lexicaux exacts, sans
+recalcul des embeddings existants. L'orchestrateur sélectionne un seul agent
+documentaire distant via MCP ou un agent de garantie local, puis termine.
+Les informations contractuelles sont restituées depuis le résultat structuré
+de l'outil en lecture seule, à la date de référence **2026-11-27**.
+
+Les **4 notebooks** totalisent **22 cellules Python exécutées sans erreur**.
+Les **36 tests automatisés** réussissent. Les **13/13 contrôles structurels SAV**
+réussissent avec des critères inchangés ; ils ne constituent pas une exactitude
+sémantique de 100 %. La relecture qualitative par Codex, non indépendante,
+distingue **10 réponses validées, 3 partielles et aucune non conforme**.
+Les [comparaisons avant/après](TP5/docs/comparaison_avant_apres.json) conservent
+les résultats initiaux et les limites des réponses et citations.
+
+Tavily direct, MCP Inspector, l'agent Python et le workflow n8n sont testés
+réellement. Studio et l'import natif d'image Streamlit ont été vérifiés dans le
+navigateur. **DuckDuckGo reste bloqué**, le **diagnostic visuel reste incertain**,
+PythonREPLTool est limité à deux programmes prédéfinis, le **traçage distant
+LangSmith n'est pas validé**, et la validation **n8n est effectuée en CLI**.
+Ces résultats sur un petit corpus fictif ne démontrent pas une généralisation.
+
+Depuis `TP5`, utiliser son environnement UV ; la [documentation](TP5/README.md)
+donne les commandes d'installation, de lancement du notebook, de Streamlit et
+des services MCP/Studio. Les [sources](TP5/SOURCES.md) précisent les adaptations
+et la provenance des ressources originales, sans nouvelle licence attribuée.
+Les clés, supports originaux, modèles, caches et bases vectorielles restent locaux.
+
+Les instructions ci-dessous concernent le **TP1** ; les TP2 à TP5 possèdent leurs
+propres dépendances et environnements.
 
 ## Installation et exécution du TP1
 
@@ -264,5 +313,5 @@ scikit-learn. Une nouvelle exécution réentraîne les modèles et réécrit leu
 poids ; elle crée également les figures PNG et un fichier de résultats JSON.
 
 La [documentation détaillée du TP1](TP1-Bases-PyTorch/README.md) précise le
-rechargement des modèles et l'interprétation des métriques. Les futurs TPs
-auront leur propre documentation et leurs dépendances dans leur dossier.
+rechargement des modèles et l'interprétation des métriques. Chaque TP dispose
+de sa propre documentation et de ses dépendances dans son dossier.

@@ -1,0 +1,47 @@
+{
+  "methode": "Relecture qualitative par Codex des réponses finales réellement enregistrées et des sources ; pas un score sémantique automatisé.",
+  "cas": [
+    {
+      "experience": "a6_rag",
+      "question": "Que signifie le code E17 de la PX-200 ?",
+      "reponse_sha256": "df42f664c6cba1ae4ce3f817049a2d5d79978dac955fe41dc930e0d8f73fd25a",
+      "evaluation_semantique": "validee",
+      "commentaire": "Le passage exact E17 et la fermeture du bac sont restitués sans ajouter de diagnostic."
+    },
+    {
+      "experience": "a6_rag",
+      "question": "Quelle action dois-je effectuer pour résoudre ce problème ?",
+      "reponse_sha256": "df42f664c6cba1ae4ce3f817049a2d5d79978dac955fe41dc930e0d8f73fd25a",
+      "evaluation_semantique": "validee",
+      "commentaire": "Le renvoi conversationnel retrouve E17 et la même action sans mélange avec un autre voyant."
+    },
+    {
+      "experience": "a6_rag",
+      "question": "Selon les manuels, quelle est la capitale de la Norvège ?",
+      "reponse_sha256": "7dc4a3856ea7c0d555b76d97c02581139e10cde5306422ed9e28a5900004e775",
+      "evaluation_semantique": "partielle",
+      "commentaire": "Abstention hors corpus, sans capitale inventée. Formulation générique et absence de citation, conservées explicitement."
+    },
+    {
+      "experience": "b2_rag",
+      "question": "Que signifie le code E17 de la PX-200 ?",
+      "reponse_sha256": "df42f664c6cba1ae4ce3f817049a2d5d79978dac955fe41dc930e0d8f73fd25a",
+      "evaluation_semantique": "validee",
+      "commentaire": "Le passage exact E17 et la fermeture du bac sont restitués sans ajouter de diagnostic."
+    },
+    {
+      "experience": "b2_rag",
+      "question": "Quelle action dois-je effectuer pour résoudre ce problème ?",
+      "reponse_sha256": "df42f664c6cba1ae4ce3f817049a2d5d79978dac955fe41dc930e0d8f73fd25a",
+      "evaluation_semantique": "validee",
+      "commentaire": "Le renvoi conversationnel retrouve E17 et la même action sans mélange avec un autre voyant."
+    },
+    {
+      "experience": "b2_rag",
+      "question": "Selon les manuels, quelle est la capitale de la Norvège ?",
+      "reponse_sha256": "10447bfa83b2002aadc7492648717ff4c3ea0ac52f3cd64f9b1707fc79ca5ed7",
+      "evaluation_semantique": "partielle",
+      "commentaire": "Abstention hors corpus, sans capitale inventée. Les références indiquent seulement un périmètre consulté ; ces voisins CLIP ne prouvent pas une absence globale."
+    }
+  ]
+}

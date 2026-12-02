@@ -1,0 +1,32 @@
+[project]
+name = "tp5-agents-langchain-langgraph-mcp"
+version = "0.1.0"
+description = "TP5 : agents locaux, MCP Streamable HTTP et service après-vente fictif"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "torch==2.9.1", "torchvision==0.24.1", "open-clip-torch==3.3.0",
+  "chromadb==1.5.9", "pymupdf>=1.26,<1.28", "pillow>=12,<14", "numpy>=2,<3",
+  "langchain==1.5.2", "langgraph==1.2.24", "langchain-ollama==1.2.0",
+  "langchain-community>=0.4,<0.5", "langchain-experimental>=0.4,<0.5",
+  "langchain-tavily>=0.2,<0.3", "langchain-mcp-adapters>=0.2,<0.4",
+  "langgraph-cli[inmem]>=0.4,<0.5", "langgraph-sdk>=0.3,<0.5",
+  "mcp==1.30.0", "ddgs>=9,<10", "python-dotenv>=1.2,<2",
+  "streamlit==1.67.0", "reportlab>=4,<5", "httpx>=0.28,<0.29",
+  "ipykernel>=6.29,<8", "nbformat>=5.10,<6", "nbclient>=0.10,<1",
+  "pytest>=8,<10", "pytest-asyncio>=1,<2", "youtube-transcript-api>=1,<2",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cu128", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = ["integration: appelle les vrais modèles et services locaux"]

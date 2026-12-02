@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-28",
+  "methode": "Interactions réelles dans Studio (navigateur intégré) et dans Chrome avec sélecteur Windows natif ; consignation après interruption sans rejouer les expériences.",
+  "streamlit": {
+    "statut": "validee",
+    "adresse": "http://127.0.0.1:8505/",
+    "validations": [
+      "Chargement et changement entre Chatbot documentaire et Service après-vente",
+      "Sélection réelle de img_px200_01 et prévisualisation de l'image",
+      "Question photo : réponse bourrage papier affichée, catégorie documentation, agent_documentaire, statut reponse_sourcee",
+      "Ouverture du panneau sources : S194524cd2d05, manuel_px200.pdf, page 1, Figure 1 et image affichée",
+      "Ouverture du panneau Appels d’outils et preuves récupérées : données JSON affichées",
+      "Création de Conversation 2, sélection indépendante, question textuelle E17 et réponse affichée",
+      "Réinitialisation de Conversation 2 : historique vidé, Conversation 1 conservée"
+    ],
+    "import_image": {
+      "statut": "validee",
+      "date_observation": "2026-11-28",
+      "date_consignation": "2026-12-02",
+      "methode": "Interactions réelles dans Google Chrome via le sélecteur Windows natif, puis lecture de l'interface et prévisualisation. Observations consignées après interruption, sans nouvelle exécution.",
+      "adresse": "http://127.0.0.1:8505/",
+      "fichier": "px200_papier.png",
+      "mode": "Service après-vente",
+      "image_demo_selectionnee": "Aucune",
+      "import_natif_reel": true,
+      "previsualisation_observee": "Panneau PX-200 fictif, voyant orange et feuille barrée ; nom px200_papier.png affiché, 14.4KB.",
+      "image_ref": "upload_45fcca22640efae7c347abca",
+      "resolution_registre_verifiee": true,
+      "question": "Mon imprimante PX-200 affiche un voyant clignotant. Que signifie le pictogramme sur la photo jointe ?",
+      "categorie_affichee": "documentation",
+      "agent_affiche": "agent_documentaire",
+      "statut_affiche": "reponse_sourcee",
+      "appel_mcp_reel": {
+        "service": "rag",
+        "outil": "rag_multimodal",
+        "date_utc": "2026-11-28T20:34:25.843876+00:00",
+        "arguments_sha256": "13d27bdf9ebfdad55feca4f280d528f97378c27bcb978c9b1b72befa7a505871",
+        "question_et_nouvelle_reference_exactes": true
+      },
+      "reponse_observee": {
+        "incertitude_affichee": "Les preuves disponibles sont insuffisantes pour établir un diagnostic ou une réponse certaine.",
+        "contenu": "Extraits de manuel_px200.pdf, page 1 : voyant orange et feuille barrée, bourrage papier dans le bac arrière, procédure d'arrêt/débranchement et retrait doux, sans forcer le mécanisme.",
+        "nature_contenu": "Résumé de l'observation, distinct d'une copie littérale de la réponse complète.",
+        "references_visibles": [
+          "S2cc65c33b225",
+          "Sa2b3cff0ec92",
+          "S779c3810159c"
+        ]
+      },
+      "limites": [
+        "Validation du parcours d'import et de l'intégration, sans certification du diagnostic visuel.",
+        "Les sources étaient visibles dans le texte de la réponse ; les deux panneaux de détail de ce cas n'ont pas été rouverts avant fermeture de la fenêtre. Leur fonctionnement avait été vérifié séparément.",
+        "Aucune nouvelle mesure de latence ou de pixels transmis n'est déduite de cette observation."
+      ]
+    },
+    "perimetre": "Contrôles d’interface antérieurs conservés ; import natif avec le backend final observé le 28 novembre et consigné le 2 décembre."
+  },
+  "sav": {
+    "statut": "validee",
+    "correction": "Ne plus conserver le graphe SAV et son client asynchrone entre deux asyncio.run ; créer un graphe par demande, sans mémoire SAV persistante.",
+    "avant": {
+      "deuxieme_demande": "Mon imprimante PX-200 numéro PX200-0042 est-elle encore sous garantie ?",
+      "resultat": "Précisez si la demande concerne le manuel ou une garantie.",
+      "trace_affichee": {
+        "noeud": "orchestrateur",
+        "erreur": "RuntimeError"
+      }
+    },
+    "apres": [
+      {
+        "question": "Mon imprimante PX-200 numéro PX200-0042 est-elle encore sous garantie ?",
+        "categorie": "garantie",
+        "agent": "agent_garantie",
+        "statut": "valide",
+        "observations": "Garantie jusqu'au 29 février 2028, défauts de fabrication couverts, dommages accidentels exclus, date de référence 27 novembre 2026, données fictives."
+      },
+      {
+        "question": "Vérifie la garantie du numéro PX200-0001.",
+        "categorie": "garantie",
+        "agent": "agent_garantie",
+        "statut": "expiree",
+        "observations": "Deuxième demande successive réussie : période 01 janvier 2023 au 31 décembre 2024, défauts de fabrication couverts, consommables exclus, date de référence 27 novembre 2026."
+      }
+    ],
+    "limite": "Import d'image dans le navigateur non validé ; les essais d'interface ne constituent pas une évaluation générale de fidélité.",
+    "perimetre": "Garanties et conversations déjà vérifiées ; parcours d’import natif final vérifié séparément, avec diagnostic visuel incertain.",
+    "import_natif": "docs/validations/streamlit_import.json"
+  },
+  "studio": {
+    "date_utc": "2026-11-28T20:34:22.671382+00:00",
+    "statut": "validee",
+    "parcours_graphique_reel": true,
+    "graphe_visible": [
+      "__start__",
+      "agent",
+      "tools",
+      "ancrage",
+      "__end__"
+    ],
+    "question": "Que signifie le code E17 sur la PX-200 ?",
+    "outil_visible": "rechercher_documents",
+    "appels": 1,
+    "reponse_affichee": "Éléments documentés dans les passages consultés :\n\n« px-200 : entretien et limites document pedagogique fictif - aucun fabricant réel code e17 : bac papier non fermé. fermer complètement le bac. » [S22a6d72f9b46] manuel_px200.pdf, page 3.",
+    "avertissement": {
+      "cle_locale_presente_sans_valeur": true,
+      "env_resolu_correct": true,
+      "tracage_active": false,
+      "flag_langsmith": false,
+      "cause_confirmee_dans_code_installe": "flags.langsmith = bool(LANGSMITH_CONTROL_PLANE_API_KEY) and bool(TRACING)",
+      "redemarrage_necessaire": false
+    },
+    "trace_distante_langsmith_validee": false,
+    "date_consignation": "2026-12-02",
+    "methode": "Parcours graphique observé le 28 novembre : graphe, entrée, étapes tools/ancrage et réponse finale inspectés. État du thread lu ensuite sans nouvel appel au modèle.",
+    "adresse": "https://smith.langchain.com/studio/?baseUrl=http://127.0.0.1:2024",
+    "preuve": "docs/validations/studio_graphique.json"
+  },
+  "code_final_sha256": {
+    "app.py": "68f8eaec65e35347e972f83e88362d40d29b853463e9ccce34f4fef804fb1114"
+  },
+  "date_actualisation": "2026-12-02"
+}

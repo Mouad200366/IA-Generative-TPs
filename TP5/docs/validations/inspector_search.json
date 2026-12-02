@@ -1,0 +1,21 @@
+{
+  "statut": "validee",
+  "transport": "Streamable HTTP",
+  "mode": "Inspector CLI officiel",
+  "exit_code": 0,
+  "isError": false,
+  "liens": [
+    {
+      "titre": "StateGraph | langgraph | LangChain Reference",
+      "url": "https://reference.langchain.com/python/langgraph/graph/state/StateGraph"
+    },
+    {
+      "titre": "StateGraph | LangGraph.js API Reference",
+      "url": "https://langchain-ai.github.io/langgraphjs/reference/classes/langgraph.StateGraph.html"
+    },
+    {
+      "titre": "LangGraph for Beginners, Part 4: StateGraph.",
+      "url": "https://medium.com/ai-agents/langgraph-for-beginners-part-4-stategraph-794004555369"
+    }
+  ]
+}

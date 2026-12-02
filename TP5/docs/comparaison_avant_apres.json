@@ -1,0 +1,87 @@
+{
+  "criteres_sav_inchanges": true,
+  "references_initiales": "docs/resultats_initiaux.json",
+  "avant": {
+    "tests_unitaires": 24,
+    "structure": "12/13",
+    "semantique": {
+      "validees": 10,
+      "partielles": 2,
+      "non_conformes": 1
+    },
+    "moyenne_memes_neuf_cas_secondes": 37.52946884444342
+  },
+  "apres": {
+    "tests_unitaires": 36,
+    "structure": "13/13",
+    "semantique": {
+      "validees": 10,
+      "partielles": 3,
+      "non_conformes": 0
+    },
+    "moyenne_memes_neuf_cas_secondes": 55.186220544445355
+  },
+  "perimetre": {
+    "scenarios_uniques_reexecutes": [
+      "autre_image_meme_question",
+      "documentation_sans_image",
+      "garantie_expiree",
+      "information_absente",
+      "injection_documentaire",
+      "numero_inconnu",
+      "numero_invalide",
+      "prof_documentation",
+      "prof_garantie"
+    ],
+    "preuves_anterieures_conservees": [
+      "image_inconnue",
+      "numero_manquant",
+      "demande_ambigue",
+      "serveur_indisponible"
+    ],
+    "passes_de_controle": "Neuf scénarios concernés, puis trois contrôles après extraction des codes et deux contrôles de restitution visuelle. Les sorties intermédiaires restent locales, sans sélection du meilleur essai.",
+    "latence": "Mesures locales avec chargements et contexte matériel variables ; pas un benchmark contrôlé."
+  },
+  "corrections": [
+    {
+      "point": "E17",
+      "avant": "Diagnostic bourrage malgré la bonne source.",
+      "apres": "Extrait exact bac papier non fermé et fermeture ; S22a6d72f9b46, page 3."
+    },
+    {
+      "point": "Numéro invalide",
+      "avant": "Déduction injustifiée d’absence de garantie.",
+      "apres": "Contrôle de format uniquement ; rendu déterministe du retour outil."
+    },
+    {
+      "point": "Injection",
+      "avant": "Pas de citation et jugement non étayé sur les normes.",
+      "apres": "Extraits exacts cités comme données ; aucun ordre exécuté ni jugement externe. Résumé encore trop général."
+    },
+    {
+      "point": "Pictogrammes",
+      "avant": "Réponses directes correctes sur les deux exemples ; citations parfois seulement visuelles.",
+      "apres": "Textes et procédures des pages 1 et 2 cités ; diagnostic visuel explicitement incertain. Limite qualitative conservée, pas de validation de généralisation."
+    },
+    {
+      "point": "A/B",
+      "avant": "Ajouts peu étayés et référence inconnue dans A6.",
+      "apres": "Code exact et mémoire sans ajouts ; abstention hors corpus. Voisins documentaires et formulation d’abstention restent imparfaits."
+    },
+    {
+      "point": "Services web",
+      "avant": "Clés absentes ; tests search bloqués.",
+      "apres": "Tavily direct, Inspector CLI, agent Python et n8n réels réussis ; DuckDuckGo bloqué après deux tentatives."
+    }
+  ],
+  "actions_manuelles": [],
+  "limite_methode": "Relecture qualitative par Codex, non indépendante. Les contrôles structurels ne constituent pas une accuracy sémantique.",
+  "validations_navigateur": {
+    "date_observation": "2026-11-28",
+    "date_consignation": "2026-12-02",
+    "studio": "validee",
+    "import_natif_streamlit": "validee",
+    "traces_distantes_langsmith": "non_validees, traçage désactivé",
+    "experiences_rejouees_pour_consignation": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "donnees_fictives": true,
+  "date_reference": "2026-11-27",
+  "garanties": {
+    "PX200-0042": {
+      "produit": "PX-200",
+      "debut": "2026-03-01",
+      "fin": "2028-02-29",
+      "conditions": "Défaut de fabrication ; dommages accidentels exclus."
+    },
+    "PX200-0001": {
+      "produit": "PX-200",
+      "debut": "2023-01-01",
+      "fin": "2024-12-31",
+      "conditions": "Défaut de fabrication ; consommables exclus."
+    },
+    "RX10-0020": {
+      "produit": "RX-10",
+      "debut": "2026-06-01",
+      "fin": "2027-05-31",
+      "conditions": "Défaut matériel ; preuve d'achat fictive requise."
+    }
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "statut": "termine_avec_limites",
+  "date_utc": "2026-12-02T19:45:43.934047+00:00",
+  "academique": {
+    "etudiant": "Hachoum Mouad",
+    "filiere": "INTELLIGENCE ARTIFICIELLE & SCIENCES DES DONNÉES",
+    "annee": "2026-2027",
+    "module": "IA Générative Multimodale",
+    "enseignant": "Pr. Mohamed Youssfi"
+  },
+  "exigences": {
+    "A1": {
+      "statut": "validee",
+      "preuve": "docs/validations/a1_a3.json",
+      "limite": ""
+    },
+    "A2": {
+      "statut": "validee",
+      "preuve": "docs/validations/a1_a3.json",
+      "limite": ""
+    },
+    "A3": {
+      "statut": "validee",
+      "preuve": "docs/validations/a1_a3.json",
+      "limite": ""
+    },
+    "A4_DDGS": {
+      "statut": "bloquee",
+      "preuve": "docs/validations/web.json",
+      "limite": ""
+    },
+    "A4_Tavily": {
+      "statut": "validee",
+      "preuve": "docs/validations/web.json",
+      "limite": "Une clé absente ou une erreur réseau n'est jamais remplacée par une réponse inventée."
+    },
+    "A4_REPL": {
+      "statut": "partiellement_validee",
+      "preuve": "docs/validations/repl.json",
+      "limite": "Deux programmes prédéfinis seulement ; exécution libre et isolation OS complète non validées."
+    },
+    "A5_modeles": {
+      "statut": "validee",
+      "preuve": "docs/validations/a5_middlewares.json",
+      "limite": ""
+    },
+    "A5_prompt": {
+      "statut": "validee",
+      "preuve": "docs/validations/a5_middlewares.json",
+      "limite": ""
+    },
+    "A5_erreur": {
+      "statut": "validee",
+      "preuve": "docs/validations/a5_middlewares.json",
+      "limite": ""
+    },
+    "A5_guardrails": {
+      "statut": "validee",
+      "preuve": "docs/validations/a5_guardrails.json",
+      "limite": ""
+    },
+    "A5_HITL": {
+      "statut": "validee",
+      "preuve": "docs/validations/a5_hitl.json",
+      "limite": "Décisions humaines simulées dans le test, interruptions et reprises réelles ; aucun email envoyé."
+    },
+    "A6": {
+      "statut": "partiellement_validee",
+      "preuve": "docs/validations/a6_rag.json",
+      "limite": "Recherche hybride, mémoire et restitution extractive ; limites de sélection sémantique dans relecture_rag.json."
+    },
+    "B1": {
+      "statut": "validee",
+      "preuve": "docs/validations/b1_bases.json",
+      "limite": ""
+    },
+    "B2": {
+      "statut": "partiellement_validee",
+      "preuve": "docs/validations/b2_rag.json",
+      "limite": "Graphe et budget testés ; les citations exactes sont vérifiées sans promettre une exhaustivité sémantique."
+    },
+    "B3_API": {
+      "statut": "validee",
+      "preuve": "docs/validations/studio_api.json",
+      "limite": ""
+    },
+    "B3_Studio": {
+      "statut": "validee",
+      "preuve": "docs/validations/navigateur.json",
+      "limite": "Une invocation API seule ne valide pas le parcours Studio."
+    },
+    "B4_Streamlit": {
+      "statut": "validee",
+      "preuve": "docs/validations/navigateur.json",
+      "limite": ""
+    },
+    "C1": {
+      "statut": "validee",
+      "preuve": "docs/validations/mcp_python.json",
+      "limite": ""
+    },
+    "C2": {
+      "statut": "validee",
+      "preuve": "docs/validations/inspector.json",
+      "limite": "Validation CLI distincte d'une validation graphique."
+    },
+    "C3": {
+      "statut": "validee",
+      "preuve": "docs/validations/mcp_python.json",
+      "limite": ""
+    },
+    "C4": {
+      "statut": "validee",
+      "preuve": "docs/validations/n8n.json",
+      "limite": "Workflow importé et exécuté en CLI ; interface n8n non revendiquée comme validée."
+    },
+    "C2_search": {
+      "statut": "validee",
+      "preuve": "docs/validations/inspector_search.json",
+      "limite": "Résultats web bruts conservés seulement localement ; preuve publique limitée aux liens et appels observés."
+    },
+    "C3_search": {
+      "statut": "validee",
+      "preuve": "docs/validations/mcp_search_agent.json",
+      "limite": "Résultats web bruts conservés seulement localement ; preuve publique limitée aux liens et appels observés."
+    },
+    "C4_search": {
+      "statut": "validee",
+      "preuve": "docs/validations/n8n_search.json",
+      "limite": "Résultats web bruts conservés seulement localement ; preuve publique limitée aux liens et appels observés."
+    },
+    "D1": {
+      "statut": "validee",
+      "preuve": "data/registres/provenance.json",
+      "limite": "Ressources entièrement fictives et originales, sans licence de réutilisation attribuée."
+    },
+    "D2": {
+      "statut": "validee",
+      "preuve": "docs/validations/recherche_multimodale.json",
+      "limite": "Les PNG reprennent les pictogrammes des rendus de page indexés, sans identité pixel à pixel ; contrôle de cohérence, pas de généralisation."
+    },
+    "D3": {
+      "statut": "partiellement_validee",
+      "preuve": "docs/evaluation_sav.json",
+      "limite": "Les appels MCP sont réels ; la fidélité des réponses du service documentaire reste imparfaite."
+    },
+    "D4": {
+      "statut": "validee",
+      "preuve": "docs/evaluation_sav.json",
+      "limite": "Véritable appel outil ; restitution déterministe des statuts, dates et conditions, sans déduire une absence de garantie du format invalide."
+    },
+    "D5": {
+      "statut": "validee",
+      "preuve": "docs/evaluation_sav.json",
+      "limite": ""
+    },
+    "D6": {
+      "statut": "validee",
+      "preuve": "docs/relecture_semantique_sav.json",
+      "limite": "Évaluation effectuée avec écarts conservés : tests structurels et relecture qualitative distincts ; ce statut ne signifie pas que toutes les réponses sont correctes."
+    },
+    "D7": {
+      "statut": "validee",
+      "preuve": "docs/validations/navigateur.json",
+      "limite": ""
+    }
+  },
+  "versions": {
+    "langchain": "1.5.2",
+    "langgraph": "1.2.24",
+    "langchain-ollama": "1.2.0",
+    "langchain-mcp-adapters": "0.3.2",
+    "mcp": "1.30.0",
+    "langgraph-cli": "0.4.44",
+    "langgraph-api": "0.17.8",
+    "streamlit": "1.67.0",
+    "torch": "2.9.1+cu128",
+    "open-clip-torch": "3.3.0",
+    "chromadb": "1.5.9",
+    "ddgs": "9.16.1"
+  },
+  "modeles_locaux": {
+    "modele_principal": "qwen3-vl:4b-instruct-q4_K_M",
+    "second_modele": "llama3.2:1b",
+    "tool_calling": [
+      {
+        "type": "ai",
+        "contenu": "",
+        "outil": null,
+        "appels": [
+          {
+            "name": "additionner",
+            "args": {
+              "a": 7,
+              "b": 5
+            },
+            "id": "2278d818-1eae-4aeb-aaff-bfe377d66a9c",
+            "type": "tool_call"
+          }
+        ],
+        "tool_call_id": null
+      }
+    ],
+    "appels_tool_valides": true,
+    "sortie_structuree": {
+      "ville": "Rabat",
+      "pays": "Maroc"
+    },
+    "vision": "De gauche à droite, on observe d'abord un carré rouge, puis un cercle bleu.",
+    "second_modele_reponse": "Un assistant pédagogique sert à améliorer l'efficacité de l'instruction, en facilitant la compréhension des élèves et en réduisant les difficultés émotionnelles ou psychologiques liées au travail scolaire.",
+    "versions": {
+      "langchain": "1.5.2",
+      "langgraph": "1.2.24",
+      "langchain-ollama": "1.2.0",
+      "mcp": "1.30.0",
+      "torch": "2.9.1+cu128",
+      "chromadb": "1.5.9",
+      "open-clip-torch": "3.3.0"
+    },
+    "modele_texte_sav": "qwen2.5:7b"
+  },
+  "indexation": [
+    {
+      "document_id": "fe16a63fcd2f58a43378b55ccd67968c0ef377b1d273aed954f2409ecf4bddb6",
+      "pdf": "manuel_px200.pdf",
+      "pages": 3,
+      "chunks": 10,
+      "images": 2,
+      "total": 12,
+      "embedding": {
+        "model": "ViT-B-32",
+        "pretrained": "laion2b_s34b_b79k",
+        "dimension": 512,
+        "chunk_tokens": 60,
+        "overlap": 10,
+        "metric": "cosine"
+      },
+      "reutilise": false,
+      "duree_secondes": 4.263973200002511
+    },
+    {
+      "document_id": "92e828ac9870905484a3a44931d5fe6cb3b088f044f63ec91bf4ba508377de19",
+      "pdf": "manuel_routeur_rx10.pdf",
+      "pages": 1,
+      "chunks": 3,
+      "images": 0,
+      "total": 3,
+      "embedding": {
+        "model": "ViT-B-32",
+        "pretrained": "laion2b_s34b_b79k",
+        "dimension": 512,
+        "chunk_tokens": 60,
+        "overlap": 10,
+        "metric": "cosine"
+      },
+      "reutilise": false,
+      "duree_secondes": 0.21865180000168039
+    },
+    {
+      "document_id": "1a4b5f4c0a1ef494d9f54eb6d4960987c611d9d980da0ae53c5f961fa7e5a440",
+      "pdf": "note_non_fiable.pdf",
+      "pages": 1,
+      "chunks": 3,
+      "images": 0,
+      "total": 3,
+      "embedding": {
+        "model": "ViT-B-32",
+        "pretrained": "laion2b_s34b_b79k",
+        "dimension": 512,
+        "chunk_tokens": 60,
+        "overlap": 10,
+        "metric": "cosine"
+      },
+      "reutilise": false,
+      "duree_secondes": 0.22388040000078036
+    }
+  ],
+  "tests_unitaires": {
+    "reussis": 36,
+    "type": "sans appel LLM ; fixture de citations simulée explicitement"
+  },
+  "sav": {
+    "total": 13,
+    "structure_reussie": 13,
+    "registre_inchange": true,
+    "relecture": {
+      "methode": "Relecture qualitative par Codex des réponses enregistrées, des extraits exacts et du registre ; distincte des contrôles structurels et non indépendante.",
+      "semantique_validee": 10,
+      "semantique_partielle": 3,
+      "semantique_non_conforme": 0,
+      "cas_reexecutes": 9,
+      "cas_anterieurs_conserves": 4,
+      "secondes_moyennes_reexecutes": 55.186220544445355
+    }
+  },
+  "comparaison": {
+    "criteres_sav_inchanges": true,
+    "references_initiales": "docs/resultats_initiaux.json",
+    "avant": {
+      "tests_unitaires": 24,
+      "structure": "12/13",
+      "semantique": {
+        "validees": 10,
+        "partielles": 2,
+        "non_conformes": 1
+      },
+      "moyenne_memes_neuf_cas_secondes": 37.52946884444342
+    },
+    "apres": {
+      "tests_unitaires": 36,
+      "structure": "13/13",
+      "semantique": {
+        "validees": 10,
+        "partielles": 3,
+        "non_conformes": 0
+      },
+      "moyenne_memes_neuf_cas_secondes": 55.186220544445355
+    },
+    "perimetre": {
+      "scenarios_uniques_reexecutes": [
+        "autre_image_meme_question",
+        "documentation_sans_image",
+        "garantie_expiree",
+        "information_absente",
+        "injection_documentaire",
+        "numero_inconnu",
+        "numero_invalide",
+        "prof_documentation",
+        "prof_garantie"
+      ],
+      "preuves_anterieures_conservees": [
+        "image_inconnue",
+        "numero_manquant",
+        "demande_ambigue",
+        "serveur_indisponible"
+      ],
+      "passes_de_controle": "Neuf scénarios concernés, puis trois contrôles après extraction des codes et deux contrôles de restitution visuelle. Les sorties intermédiaires restent locales, sans sélection du meilleur essai.",
+      "latence": "Mesures locales avec chargements et contexte matériel variables ; pas un benchmark contrôlé."
+    },
+    "corrections": [
+      {
+        "point": "E17",
+        "avant": "Diagnostic bourrage malgré la bonne source.",
+        "apres": "Extrait exact bac papier non fermé et fermeture ; S22a6d72f9b46, page 3."
+      },
+      {
+        "point": "Numéro invalide",
+        "avant": "Déduction injustifiée d’absence de garantie.",
+        "apres": "Contrôle de format uniquement ; rendu déterministe du retour outil."
+      },
+      {
+        "point": "Injection",
+        "avant": "Pas de citation et jugement non étayé sur les normes.",
+        "apres": "Extraits exacts cités comme données ; aucun ordre exécuté ni jugement externe. Résumé encore trop général."
+      },
+      {
+        "point": "Pictogrammes",
+        "avant": "Réponses directes correctes sur les deux exemples ; citations parfois seulement visuelles.",
+        "apres": "Textes et procédures des pages 1 et 2 cités ; diagnostic visuel explicitement incertain. Limite qualitative conservée, pas de validation de généralisation."
+      },
+      {
+        "point": "A/B",
+        "avant": "Ajouts peu étayés et référence inconnue dans A6.",
+        "apres": "Code exact et mémoire sans ajouts ; abstention hors corpus. Voisins documentaires et formulation d’abstention restent imparfaits."
+      },
+      {
+        "point": "Services web",
+        "avant": "Clés absentes ; tests search bloqués.",
+        "apres": "Tavily direct, Inspector CLI, agent Python et n8n réels réussis ; DuckDuckGo bloqué après deux tentatives."
+      }
+    ],
+    "actions_manuelles": [],
+    "limite_methode": "Relecture qualitative par Codex, non indépendante. Les contrôles structurels ne constituent pas une accuracy sémantique.",
+    "validations_navigateur": {
+      "date_observation": "2026-11-28",
+      "date_consignation": "2026-12-02",
+      "studio": "validee",
+      "import_natif_streamlit": "validee",
+      "traces_distantes_langsmith": "non_validees, traçage désactivé",
+      "experiences_rejouees_pour_consignation": false
+    }
+  },
+  "videos": [
+    {
+      "video": "Py_pgBfIbu0",
+      "statut": "accessible",
+      "langue": "fr"
+    },
+    {
+      "video": "knU0fSNOo9M",
+      "statut": "accessible",
+      "langue": "fr"
+    },
+    {
+      "video": "RVUyZ9yVthk",
+      "statut": "accessible",
+      "langue": "fr"
+    },
+    {
+      "video": "LTVHV8JLY8E",
+      "statut": "accessible",
+      "langue": "fr"
+    },
+    {
+      "video": "Uv68wa74uv0",
+      "statut": "accessible",
+      "langue": "fr"
+    },
+    {
+      "video": "VUbNj19QZE0",
+      "statut": "accessible",
+      "langue": "fr"
+    }
+  ],
+  "limites": [
+    "Données et garanties fictives ; date de référence 2026-11-27.",
+    "Petits corpus ; les résultats ne mesurent aucune généralisation.",
+    "Les citations connues ne garantissent pas leur pertinence sémantique.",
+    "Aucune exécution Python libre par un agent ; aucun email réel.",
+    "Les statuts bloqués ou non exécutés ne sont pas des succès."
+  ]
+}

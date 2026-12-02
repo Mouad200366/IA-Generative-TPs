@@ -1,0 +1,33 @@
+{
+  "statut": "validee",
+  "mode": "CLI officiel",
+  "transport": "Streamable HTTP",
+  "node": "24.22.3 portable",
+  "inspector": "0.21.0",
+  "outils": [
+    "get_employee_infos",
+    "search"
+  ],
+  "initialisation_et_decouverte": true,
+  "employe": {
+    "name": "EmployeDemo",
+    "salary": 23000,
+    "seniority": 12,
+    "devise": "MAD",
+    "donnees_simulees": true
+  },
+  "rejet_parametre_serveur": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Error executing tool get_employee_infos: Nom de 1 à 80 caractères requis."
+      }
+    ],
+    "isError": true
+  },
+  "recherche_tavily": {
+    "statut": "bloquee",
+    "raison": "TAVILY_API_KEY absente"
+  },
+  "validation_graphique": false
+}
