@@ -1,0 +1,20 @@
+# Environnement, poids et sorties locales
+.venv/
+.cache/
+adaptateur/
+modele_fusionne/
+sortie/
+checkpoints/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+
+# Références originales du professeur, conservées localement
+*.pdf
+fine_tune_test.ipynb
+fine_tuning_v1.ipynb
+finetune_classification.ipynb
