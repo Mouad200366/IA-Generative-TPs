@@ -1,0 +1,38 @@
+# Environnements et caches locaux
+.venv/
+venv/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+
+# Poids, adaptateurs, checkpoints et sorties intermédiaires
+adaptateur/
+modele_fusionne/
+checkpoints/
+checkpoint-*/
+resultats_essai/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Références originales, conservées localement
+factures/
+*.pdf
+factures_fine_tuning_multimodal.ipynb
+factures_fine_tuning_multimodal_explications.ipynb
+*Classroom.html
+*Classroom_files/
+
+# Publication : seules les synthèses non sensibles sont versionnées
+nouvelles_factures_synthetiques/
+resultats/*
+!resultats/comparaison.csv
+!resultats/historique.csv

@@ -1,0 +1,9 @@
+Métrique,Avant (%),Après (%),Gain (points)
+JSON valide,0.0,100.0,100.0
+Schéma conforme,0.0,100.0,100.0
+Champs exacts,0.0,98.89315450555762,98.89315450555762
+Facture exacte,0.0,80.0,80.0
+Numéro exact,0.0,100.0,100.0
+TTC exact,0.0,96.66666666666667,96.66666666666667
+Lignes intégralement exactes,0.0,86.66666666666667,86.66666666666667
+Articles exacts (ordre respecté),0.0,96.5034965034965,96.5034965034965
